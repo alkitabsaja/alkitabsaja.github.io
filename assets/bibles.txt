@@ -1,1 +1,5 @@
-https://mysword-bible.info/download/getfile.php?file=kjv.bbl.mybible.gz
+https://mysword-bible.info/download/kjv.bbl.mybible.gz
+https://mysword-bible.info/download/indbaru.bbl.mybible.gz
+https://mysword-bible.info/download/mlv.bbl.mybible.zip
+https://mysword-bible.info/download/slt.bbl.mybible.gz
+https://mysword-bible.info/download/ylt.bbl.mybible.gz
