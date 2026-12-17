@@ -39,7 +39,7 @@ title: Alkitab Saja Kebenaran Mutlak Satu-satunya Firman TUHAN Tanpa Salah.
   <i class="bi bi-journal-text"></i>
   eBooks
 </a>
-<a href="/ksl/" class="btn">
+<a href="https://ksl.alkitabiah.org/#JHN.1" class="btn">
   <i class="bi bi-journal-text"></i>
   Kitab Suci Literal
 </a>
@@ -71,6 +71,10 @@ title: Alkitab Saja Kebenaran Mutlak Satu-satunya Firman TUHAN Tanpa Salah.
 <a href="https://alkitabsaja.github.io/docs/?utm_source=dis" class="btn" target="_blank">
   <i class="bi bi-shield-plus"></i>
   mirror: alkitabsaja.surge.sh
+</a>
+<a href="/ksl/" class="btn">
+  <i class="bi bi-journal-text"></i>
+  Mirror Kitab Suci Literal
 </a>
 <a href="https://archive.org/details/@alkitabiah_org/web-archive" class="btn" target="_blank">
   <i class="bi bi-shield-plus"></i>
