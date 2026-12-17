@@ -39,6 +39,10 @@ title: Alkitab Saja Kebenaran Mutlak Satu-satunya Firman TUHAN Tanpa Salah.
   <i class="bi bi-journal-text"></i>
   eBooks
 </a>
+<a href="/ksl/" class="btn">
+  <i class="bi bi-journal-text"></i>
+  Kitab Suci Literal
+</a>
 
 <div class="video-wrap">
   <iframe 
