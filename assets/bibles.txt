@@ -3,4 +3,4 @@ https://mysword-bible.info/download/kjv.bbl.mybible.gz
 https://mysword-bible.info/download/mlv.bbl.mybible.zip
 https://mysword-bible.info/download/slt.bbl.mybible.gz
 https://mysword-bible.info/download/ylt.bbl.mybible.gz
-#https://raw.githubusercontent.com/dennyhalim/interlinear-bible/main/sources/ksilt3.bbl.mybible.zip
+https://raw.githubusercontent.com/dennyhalim/interlinear-bible/main/sources/ksilt4.bbl.mybible.zip
