@@ -1,339 +1,338 @@
-#list all names, can be used for bible games
-G2
-G6
-G7
-G8
-G10
-G11
-G13
-G28
-G67
-G76
-G78
-G107
-G132
-G207
-G223
-G256
-G284
-G291
-G300
-G301
-G367
-G406
-G408
-G451
-G452
-G493
-G559
-G625
-G682
-G689
-G702
-G708
-G711
-G734
-G742
-G745
-G750
-G760
-G799
-G881
-G883
-G885
-G903
-G904
-G912
-G913
-G914
-G918
-G919
-G920
-G921
-G923
-G924
-G959
-G985
-G1003
-G1007
-G1050
-G1058
-G1059
-G1066
-G1138
-G1152
-G1158
-G1214
-G1216
-G1324
-G1354
-G1361
-G1409
-G1443
-G1478
-G1648
-G1662
-G1663
-G1664
-G1665
-G1666
-G1678
-G1681
-G1694
-G1697
-G1800
-G1802
-G1866
-G1889
-G1891
-G2037
-G2057
-G2060
-G2061
-G2069
-G2074
-G2096
-G2103
-G2131
-G2136
-G2161
-G2195
-G2196
-G2197
-G2199
-G2211
-G2216
-G2242
-G2243
-G2262
-G2264
-G2266
-G2267
-G2268
-G2269
-G2280
-G2291
-G2321
-G2333
-G2381
-G2383
-G2384
-G2385
-G2387
-G2388
-G2389
-G2391
-G2403
-G2408
-G2421
-G2422
-G2423
-G2424
-G2455
-G2456
-G2457
-G2458
-G2459
-G2464
-G2488
-G2489
-G2490
-G2491
-G2492
-G2493
-G2494
-G2495
-G2496
-G2497
-G2498
-G2499
-G2500
-G2501
-G2502
-G2533
-G2535
-G2536
-G2591
-G2786
-G2797
-G2803
-G2804
-G2810
-G2815
-G2832
-G2879
-G2883
-G2890
-G2913
-G2921
-G2958
-G2973
-G2976
-G2984
-G3017
-G3018
-G3044
-G3065
-G3066
-G3070
-G3078
-G3079
-G3090
-G3091
-G3092
-G3103
-G3104
-G3121
-G3124
-G3127
-G3128
-G3136
-G3137
-G3138
-G3156
-G3157
-G3158
-G3159
-G3160
-G3161
-G3190
-G3197
-G3198
-G3416
-G3475
-G3476
-G3477
-G3481
-G3482
-G3486
-G3488
-G3493
-G3497
-G3517
-G3518
-G3526
-G3527
-G3530
-G3532
-G3564
-G3575
-G3604
-G3652
-G3682
-G3683
-G3773
-G3774
-G3937
-G3969
-G3972
-G4069
-G4074
-G4091
-G4194
-G4196
-G4201
-G4227
-G4251
-G4252
-G4402
-G4460
-G4466
-G4478
-G4479
-G4488
-G4497
-G4498
-G4503
-G4504
-G4524
-G4527
-G4528
-G4533
-G4539
-G4545
-G4546
-G4549
-G4551
-G4562
-G4564
-G4569
-G4580
-G4584
-G4588
-G4589
-G4590
-G4609
-G4610
-G4613
-G4630
-G4672
-G4677
-G4720
-G4734
-G4736
-G4826
-G4941
-G4986
-G4988
-G4989
-G5000
-G5060
-G5061
-G5086
-G5095
-G5096
-G5103
-G5161
-G5170
-G5173
-G5181
-G5211
-G5317
-G5323
-G5345
-G5347
-G5371
-G5372
-G5376
-G5378
-G5393
-G5402
-G5415
-G5436
-G5514
-G5529
-G5601
-G5617
-#suku
-G768
-G958
-G1045
-G2187
-G2194
-G2466
-G3508
-G4502
+G768	Asher / Aser	Patriarch's name used for the tribe of Asher.	Luke 2:36
+G958	Benjamin	Patriarch's name used for the tribe of Benjamin.	Rom 11:1; Phil 3:5
+G1045	Gad	Patriarch's name used for the tribe of Gad.	Rev 7:5
+G2187	Ephraim	Place-name near Jerusalem in the NT; not an individual person there.	John 11:54
+G2194	Zebulun / Zabulon	Patriarch's name used for the tribe/region of Zebulun.	Matt 4:13
+G2466	Issachar	Patriarch's name used for the tribe of Issachar.	Rev 7:7
+G3508	Naphtali / Nephthalim	Patriarch's name used for the tribe of Naphtali.	Rev 7:6
+G4502	Reuben	Patriarch's name used for the tribe of Reuben.	Rev 7:5
+G2	Aaron	Brother of Moses; Israel's first high priest.	Heb 5:4
+G6	Abel	Son of Adam; murdered by Cain.	Matt 23:35; Heb 11:4
+G7	Abia / Abijah	King of Judah; also appears in Jesus' genealogy.	Matt 1:7
+G8	Abiathar	High priest in David's time.	Mark 2:26
+G10	Abiud	Descendant of Zerubbabel in Jesus' genealogy.	Matt 1:13
+G11	Abraham	Patriarch; father of Isaac.	Matt 1:1; John 8:53
+G13	Agabus	Christian prophet who foretold famine and Paul's arrest.	Acts 11:28; 21:10
+G28	Hagar	Sarah's servant; used in Paul's allegory.	Gal 4:24
+G67	Agrippa	Herodian ruler; the NT mentions Agrippa I and II.	Acts 25:13; 26:1
+G76	Adam	The first man.	Luke 3:38; Rom 5:14
+G78	Addi	Ancestor in Luke's genealogy of Jesus.	Luke 3:28
+G107	Azor	Ancestor in Matthew's genealogy of Jesus.	Matt 1:13
+G132	Aeneas	Paralysed man healed by Peter.	Acts 9:33
+G207	Aquila	Husband of Priscilla; Paul's fellow worker.	Acts 18:2; Rom 16:3
+G223	Alexander	Name shared by several men in the NT.	Acts 4:6; 19:33; 1 Tim 1:20; 2 Tim 4:14
+G256	Alphaeus	Father of James the Less; also associated with Levi/Matthew in the Gospels.	Matt 10:3; Mark 2:14
+G284	Aminadab / Amminadab	Ancestor in the genealogy of Jesus.	Matt 1:4; Luke 3:33
+G291	Amplias	Christian greeted by Paul.	Rom 16:8
+G300	Amon	King of Judah; father of Josiah.	Matt 1:10
+G301	Amos	Prophet named in Jesus' genealogy.	Luke 3:25
+G367	Ananias	Name shared by several men, including the husband of Sapphira and the disciple in Damascus.	Acts 5:1; 9:10; 23:2
+G406	Andrew	Apostle; brother of Simon Peter.	Matt 4:18
+G408	Andronicus	Christian relative/fellow prisoner of Paul.	Rom 16:7
+G451	Anna	Prophetess who saw the infant Jesus in the temple.	Luke 2:36
+G452	Annas	Former high priest involved in Jesus' trial.	Luke 3:2; John 18:13
+G493	Antipas	Faithful witness at Pergamos.	Rev 2:13
+G559	Apelles	Approved Christian greeted by Paul.	Rom 16:10
+G625	Apollos	Jewish teacher from Alexandria; fellow worker with Paul.	Acts 18:24; 1 Cor 3:6
+G682	Apphia	Christian sister addressed in Philemon.	Phlm 1:2
+G689	Aram	Ancestor in Jesus' genealogy.	Matt 1:3–4
+G702	Aretas	Nabataean king during Paul's ministry.	2 Cor 11:32
+G708	Aristarchus	Macedonian Christian and Paul's companion.	Acts 19:29; 20:4
+G711	Aristobulus	Member of a household greeted by Paul.	Rom 16:10
+G734	Artemas	Co-worker whom Paul planned to send to Titus.	Titus 3:12
+G742	Arphaxad	Post-Flood patriarch named in Luke's genealogy.	Luke 3:36
+G745	Archelaus	Son of Herod the Great; ruler of Judea.	Matt 2:22
+G750	Archippus	Christian minister urged to fulfil his ministry.	Col 4:17; Phlm 1:2
+G760	Asa	King of Judah; appears in Jesus' genealogy.	Matt 1:7
+G799	Asyncritus	Christian greeted by Paul.	Rom 16:14
+G881	Ahaz / Achaz	King of Judah in Jesus' genealogy.	Matt 1:9
+G883	Achaicus	Christian from Corinth who visited Paul.	1 Cor 16:17
+G885	Achim	Ancestor in Matthew's genealogy of Jesus.	Matt 1:14
+G903	Balaam	False prophet whose error is condemned.	2 Pet 2:15; Jude 1:11; Rev 2:14
+G904	Balak	King of Moab who hired Balaam.	Rev 2:14
+G912	Barabbas	Prisoner released instead of Jesus.	Matt 27:16
+G913	Barak	Judge of Israel, named among the faithful.	Heb 11:32
+G914	Barachias	Name given for the father of Zacharias in Jesus' rebuke.	Matt 23:35
+G918	Bartholomew	One of the twelve apostles.	Matt 10:3
+G919	Bar-Jesus	Jewish false prophet, also called Elymas.	Acts 13:6
+G920	Bar-Jonah	Patronymic of Simon Peter.	Matt 16:17
+G921	Barnabas	Levite from Cyprus; missionary companion of Paul.	Acts 4:36; 13:2
+G923	Barsabas	Name of Joseph Barsabas and Judas Barsabas.	Acts 1:23; 15:22
+G924	Bartimaeus	Blind man healed near Jericho; son of Timaeus.	Mark 10:46
+G959	Bernice	Sister of Agrippa II.	Acts 25:13
+G985	Blastus	Chamberlain of Herod Agrippa.	Acts 12:20
+G1003	Boaz	Ancestor of David; husband of Ruth.	Matt 1:5
+G1007	Bosor	Name-form used for Beor, Balaam's father.	2 Pet 2:15
+G1050	Gaius	Name shared by several Christians in the NT.	Acts 19:29; Rom 16:23; 3 John 1:1
+G1058	Gallio	Roman proconsul of Achaia.	Acts 18:12
+G1059	Gamaliel	Pharisee and teacher of the law.	Acts 5:34; 22:3
+G1066	Gideon	Judge of Israel; named among the faithful.	Heb 11:32
+G1138	David	King of Israel; ancestor of Christ.	Matt 1:1; Acts 2:25
+G1152	Damaris	Woman who believed Paul's preaching in Athens.	Acts 17:34
+G1158	Daniel	Prophet whose book Jesus refers to.	Matt 24:15
+G1214	Demas	Former fellow worker of Paul who later deserted him.	Col 4:14; 2 Tim 4:10
+G1216	Demetrius	Name of an Ephesian silversmith and a Christian commended by John.	Acts 19:24; 3 John 1:12
+G1324	Didymus	Name/title meaning 'Twin'; used of Thomas.	John 11:16; 20:24
+G1354	Dionysius	Athenian convert, member of the Areopagus.	Acts 17:34
+G1361	Diotrephes	Man rebuked by John for seeking pre-eminence.	3 John 1:9
+G1409	Drusilla	Wife of the governor Felix.	Acts 24:24
+G1443	Eber	Ancestor in Luke's genealogy.	Luke 3:35
+G1478	Hezekiah / Ezekias	King of Judah; appears in Jesus' genealogy.	Matt 1:9–10
+G1648	Eleazar	Ancestor in Matthew's genealogy.	Matt 1:15
+G1662	Eliakim	Ancestor in Jesus' genealogy.	Matt 1:13
+G1663	Eliezer	Ancestor in Luke's genealogy.	Luke 3:29
+G1664	Eliud	Ancestor in Matthew's genealogy.	Matt 1:14
+G1665	Elisabeth	Mother of John the Baptist.	Luke 1:5
+G1666	Elisha	Prophet mentioned by Jesus.	Luke 4:27
+G1678	Elmodam	Ancestor in Luke's genealogy.	Luke 3:28
+G1681	Elymas	Sorcerer opposed to Paul; also called Bar-Jesus.	Acts 13:8
+G1694	Emmanuel / Immanuel	Prophetic name applied to Christ.	Matt 1:23
+G1697	Hamor	Father of Shechem; mentioned in Stephen's speech.	Acts 7:16
+G1800	Enos	Son of Seth; ancestor in Luke's genealogy.	Luke 3:38
+G1802	Enoch	Patriarch who walked with God.	Luke 3:37; Heb 11:5
+G1866	Epaenetus	Firstfruits of Achaia/Asia greeted by Paul.	Rom 16:5
+G1889	Epaphras	Christian minister associated with Colossae.	Col 1:7; 4:12
+G1891	Epaphroditus	Messenger from Philippi who served Paul.	Phil 2:25
+G2037	Erastus	Christian worker; city treasurer at Corinth.	Acts 19:22; Rom 16:23
+G2057	Hermas	Christian greeted by Paul.	Rom 16:14
+G2060	Hermes	Christian greeted by Paul.	Rom 16:14
+G2061	Hermogenes	Man in Asia who turned away from Paul.	2 Tim 1:15
+G2069	Esli	Ancestor in Luke's genealogy.	Luke 3:25
+G2074	Hezron	Patriarch and ancestor in Jesus' genealogy.	Matt 1:3; Luke 3:33
+G2096	Eve	First woman; mentioned by Paul.	2 Cor 11:3; 1 Tim 2:13
+G2103	Eubulus	Christian who sends greetings to Timothy.	2 Tim 4:21
+G2131	Eunice	Mother of Timothy.	2 Tim 1:5
+G2136	Euodia	Christian woman at Philippi.	Phil 4:2
+G2161	Eutychus	Young man restored to life by Paul.	Acts 20:9
+G2195	Zacchaeus	Chief publican who received Jesus.	Luke 19:2
+G2196	Zara / Zerah	Son of Judah and Tamar; ancestor in Jesus' genealogy.	Matt 1:3
+G2197	Zacharias	Father of John the Baptist.	Luke 1:5
+G2199	Zebedee	Father of James and John.	Matt 4:21
+G2211	Zenas	Lawyer and Christian worker.	Titus 3:13
+G2216	Zerubbabel / Zorobabel	Leader after the exile; ancestor of Jesus.	Matt 1:12; Luke 3:27
+G2242	Heli	Name in Luke's genealogy of Jesus.	Luke 3:23
+G2243	Elijah / Elias	Prophet; John the Baptist came in his spirit and power.	Matt 11:14; Luke 1:17
+G2262	Er	Son of Judah; ancestor named in Luke's genealogy.	Luke 3:28
+G2264	Herod	Name shared by several Herodian rulers.	Matt 2:1; Luke 23:7
+G2266	Herodias	Woman involved in the death of John the Baptist.	Matt 14:3
+G2267	Herodion	Christian greeted by Paul.	Rom 16:11
+G2268	Isaiah / Esaias	Prophet whose words are quoted in the NT.	Matt 3:3; John 12:38
+G2269	Esau	Son of Isaac; example in Paul's teaching.	Rom 9:13; Heb 11:20
+G2280	Thaddaeus	One of the twelve apostles.	Matt 10:3
+G2291	Thara	Father of Abraham; ancestor in Luke's genealogy.	Luke 3:34
+G2321	Theophilus	Recipient of Luke and Acts.	Luke 1:3; Acts 1:1
+G2333	Theudas	Leader of a failed uprising mentioned by Gamaliel.	Acts 5:36
+G2381	Thomas	One of the twelve; called Didymus.	John 11:16; 20:24
+G2383	Jairus	Ruler of the synagogue whose daughter Jesus raised.	Mark 5:22
+G2384	Jacob	Patriarch; father of the twelve tribes.	Matt 1:2; Rom 9:13
+G2385	James	Name shared by several men, including two apostles.	Matt 4:21; Acts 12:2
+G2387	Jambres	Egyptian opponent of Moses, named by Paul.	2 Tim 3:8
+G2388	Janna	Ancestor in Luke's genealogy.	Luke 3:24
+G2389	Jannes	Egyptian opponent of Moses, named by Paul.	2 Tim 3:8
+G2391	Jared	Patriarch in Luke's genealogy.	Luke 3:37
+G2403	Jezebel	Woman at Thyatira rebuked for leading people into sin.	Rev 2:20
+G2408	Jeremiah / Jeremias	Prophet whose words are quoted in the NT.	Matt 2:17; 27:9
+G2421	Jesse	Father of David.	Matt 1:5–6; Rom 15:12
+G2422	Jephthah	Judge of Israel, named among the faithful.	Heb 11:32
+G2423	Jechonias	King/ancestor in Jesus' genealogy.	Matt 1:11–12
+G2424	Jesus	The Lord Jesus Christ; Strong's also notes other men bearing this name.	Matt 1:1; Luke 2:11
+G2455	Judah / Judas / Jude	Patriarch and name shared by several NT men, including Judas Iscariot.	Matt 1:2; John 6:71; Jude 1:1
+G2456	Julia	Christian woman greeted by Paul.	Rom 16:15
+G2457	Julius	Centurion who escorted Paul to Rome.	Acts 27:1
+G2458	Junias / Junia	Christian greeted by Paul; gender/reading is disputed.	Rom 16:7
+G2459	Justus	Name shared by several Christians in the NT.	Acts 1:23; 18:7; Col 4:11
+G2464	Isaac	Son of Abraham; patriarch.	Matt 1:2; Rom 9:7
+G2488	Joatham / Jotham	King of Judah in Jesus' genealogy.	Matt 1:9
+G2489	Joanna	Woman who followed Jesus and supported His ministry.	Luke 8:3
+G2490	Joannas	Ancestor in Luke's genealogy.	Luke 3:27
+G2491	John	Name shared by several men, especially John the Baptist and the apostle John.	Matt 3:1; John 1:6
+G2492	Job	Righteous man whose patience is cited by James.	James 5:11
+G2493	Joel	Prophet quoted by Peter at Pentecost.	Acts 2:16
+G2494	Jonan	Ancestor in Luke's genealogy.	Luke 3:30
+G2495	Jonah / Jonas	Prophet whose sign Jesus mentions.	Matt 12:39; 16:4
+G2496	Joram	King of Judah in Jesus' genealogy.	Matt 1:8
+G2497	Jorim	Ancestor in Luke's genealogy.	Luke 3:29
+G2498	Jehoshaphat / Josaphat	King of Judah in Jesus' genealogy.	Matt 1:8
+G2499	Jose	Name in Luke's genealogy.	Luke 3:26
+G2500	Joses	Name shared by men in the Gospels.	Matt 13:55; 27:56
+G2501	Joseph	Name shared by several men, including Mary's husband and Joseph of Arimathaea.	Matt 1:16; 27:57
+G2502	Josias / Josiah	King of Judah in Jesus' genealogy.	Matt 1:10–11
+G2533	Caiaphas	High priest involved in the plot against Jesus.	John 11:49; 18:13
+G2535	Cain	Son of Adam who murdered Abel.	Heb 11:4; 1 John 3:12
+G2536	Cainan	Ancestor in Luke's genealogy.	Luke 3:36
+G2591	Carpus	Christian in Troas who kept Paul's cloak and books.	2 Tim 4:13
+G2786	Cephas	Name given to Simon Peter.	John 1:42; 1 Cor 1:12
+G2797	Kis / Kish	Father of Saul, Israel's first king.	Acts 13:21
+G2803	Claudia	Christian woman in Rome who sends greetings to Timothy.	2 Tim 4:21
+G2804	Claudius	Roman emperor during the famine and the expulsion of Jews from Rome.	Acts 11:28; 18:2
+G2810	Cleopas	One of the two disciples on the road to Emmaus.	Luke 24:18
+G2815	Clement	Christian fellow worker of Paul at Philippi.	Phil 4:3
+G2832	Clopas	Husband/family member associated with Mary at the cross.	John 19:25
+G2879	Core / Korah	Leader of the rebellion against Moses.	Jude 1:11
+G2883	Cornelius	Roman centurion who believed the gospel.	Acts 10:1
+G2890	Quartus	Christian brother greeted by Paul.	Rom 16:23
+G2913	Crescens	Co-worker who went to Galatia.	2 Tim 4:10
+G2921	Crispus	Ruler of the synagogue who believed in the Lord.	Acts 18:8
+G2958	Quirinius / Cyrenius	Roman governor of Syria at the time of the census.	Luke 2:2
+G2973	Cosam	Ancestor in Luke's genealogy.	Luke 3:28
+G2976	Lazarus	Name of the man raised by Jesus and a man in Jesus' parable.	Luke 16:20; John 11:1
+G2984	Lamech	Patriarch in Luke's genealogy.	Luke 3:36
+G3017	Levi	Son of Jacob; also the tax collector called by Jesus.	Mark 2:14; Luke 3:24
+G3018	Leuis / Levi	Form used for an ancestor in Luke's genealogy.	Luke 3:24
+G3044	Linus	Christian in Rome who sends greetings through Paul.	2 Tim 4:21
+G3065	Luke	Beloved physician and fellow worker of Paul.	Col 4:14; 2 Tim 4:11
+G3066	Lucius	Christian teacher at Antioch; also a relative of Paul is named Lucius.	Acts 13:1; Rom 16:21
+G3070	Lydia	Seller of purple who believed Paul's preaching.	Acts 16:14
+G3078	Lysanias	Tetrarch of Abilene.	Luke 3:1
+G3079	Lysias	Chief captain in Jerusalem who dealt with Paul's case.	Acts 23:26
+G3090	Lois	Grandmother of Timothy.	2 Tim 1:5
+G3091	Lot	Nephew of Abraham; example used by Jesus and Peter.	Luke 17:28; 2 Pet 2:7
+G3092	Maath	Ancestor in Luke's genealogy.	Luke 3:26
+G3103	Methuselah / Mathusala	Patriarch in Luke's genealogy.	Luke 3:37
+G3104	Mainan / Menan	Ancestor in Luke's genealogy.	Luke 3:31
+G3121	Maleleel / Mahalaleel	Patriarch in Luke's genealogy.	Luke 3:37
+G3124	Malchus	Servant of the high priest whose ear Peter cut off.	John 18:10
+G3127	Manaen	Christian teacher at Antioch; foster-brother of Herod the tetrarch.	Acts 13:1
+G3128	Manasseh	King of Judah; appears in Jesus' genealogy.	Matt 1:10
+G3136	Martha	Sister of Mary and Lazarus.	Luke 10:38; John 11:1
+G3137	Mary / Maria / Mariam	Name shared by several women, including Jesus' mother and Mary Magdalene.	Matt 1:16; Luke 8:2; John 19:25
+G3138	Mark / Marcus	John Mark, companion of Barnabas and Paul; author traditionally associated with Mark's Gospel.	Acts 12:12; 15:37
+G3156	Matthew	Apostle and former publican.	Matt 9:9; 10:3
+G3157	Matthan	Ancestor in Matthew's genealogy.	Matt 1:15
+G3158	Matthat	Name of two men in Luke's genealogy.	Luke 3:24, 29
+G3159	Matthias	Chosen to replace Judas among the apostles.	Acts 1:23, 26
+G3160	Mattatha	Ancestor in Luke's genealogy.	Luke 3:31
+G3161	Mattathias	Ancestor in Luke's genealogy.	Luke 3:25
+G3190	Melea	Ancestor in Luke's genealogy.	Luke 3:31
+G3197	Melchi	Name of ancestors in Luke's genealogy.	Luke 3:24, 28
+G3198	Melchizedek	King of Salem and priest of the most high God.	Heb 5:6; 7:1
+G3416	Mnason	Early disciple from Cyprus who hosted Paul.	Acts 21:16
+G3475	Moses	Prophet and lawgiver of Israel.	Matt 8:4; John 5:46
+G3476	Naasson	Ancestor in Jesus' genealogy.	Matt 1:4
+G3477	Naggai / Nagge	Ancestor in Luke's genealogy.	Luke 3:25
+G3481	Nathan	Prophet in the Old Testament; ancestor in Luke's genealogy.	Luke 3:31
+G3482	Nathanael	Disciple introduced to Jesus by Philip.	John 1:45
+G3486	Naum / Nahum	Prophet/ancestor named in Luke's genealogy.	Luke 3:25
+G3488	Narcissus	Roman whose household is greeted by Paul.	Rom 16:11
+G3493	Nachor / Nahor	Grandfather of Abraham; ancestor in Luke's genealogy.	Luke 3:34
+G3497	Neeman / Naaman	Syrian captain healed in the days of Elisha.	Luke 4:27
+G3517	Nereus	Christian greeted by Paul.	Rom 16:15
+G3518	Neri	Ancestor in Jesus' genealogy.	Luke 3:27
+G3526	Niger	Simeon called Niger, a teacher at Antioch.	Acts 13:1
+G3527	Nicanor	One of the seven chosen to serve the church in Jerusalem.	Acts 6:5
+G3530	Nicodemus	Pharisee who came to Jesus by night.	John 3:1
+G3532	Nicolaus	Proselyte of Antioch; one of the seven.	Acts 6:5
+G3564	Nymphas / Nympha	Christian associated with the church meeting in a house.	Col 4:15
+G3575	Noah / Noe	Patriarch who built the ark.	Matt 24:37; Heb 11:7
+G3604	Ozias / Uzziah	King of Judah in Jesus' genealogy.	Matt 1:8–9
+G3652	Olympas	Christian greeted by Paul.	Rom 16:15
+G3682	Onesimus	Runaway servant converted through Paul.	Phlm 1:10; Col 4:9
+G3683	Onesiphorus	Christian who often refreshed Paul.	2 Tim 1:16
+G3773	Urbanus	Fellow worker in Christ greeted by Paul.	Rom 16:9
+G3774	Urias / Uriah	Hittite whose wife was Bathsheba.	Matt 1:6
+G3937	Parmenas	One of the seven chosen to serve the church.	Acts 6:5
+G3969	Patrobas	Christian greeted by Paul.	Rom 16:14
+G3972	Paul / Paulus	Apostle to the Gentiles; formerly called Saul.	Acts 13:9; Rom 1:1
+G4069	Persis	Beloved Christian woman who laboured much in the Lord.	Rom 16:12
+G4074	Peter / Petros	Apostle; also called Simon and Cephas.	Matt 4:18; John 1:42
+G4091	Pilate / Pilatos	Roman governor who sentenced Jesus to crucifixion.	Matt 27:2
+G4194	Pontius	Name element in Pontius Pilate.	Matt 27:2; 1 Tim 6:13
+G4196	Publius	Chief man of Malta who received Paul.	Acts 28:7
+G4201	Porcius	Name element in Porcius Festus.	Acts 24:27
+G4227	Pudens	Christian in Rome who sends greetings to Timothy.	2 Tim 4:21
+G4251	Prisca	Christian woman; wife of Aquila.	Rom 16:3; 2 Tim 4:19
+G4252	Priscilla	Christian woman; wife of Aquila.	Acts 18:2; Rom 16:3
+G4402	Prochorus	One of the seven chosen to serve the church.	Acts 6:5
+G4460	Rahab	Woman of Jericho who received the spies.	Matt 1:5; Heb 11:31
+G4466	Ragau	Patriarch in Luke's genealogy.	Luke 3:35
+G4478	Rachel	Wife of Jacob; cited in Matthew's account of Herod's slaughter.	Matt 2:18
+G4479	Rebecca / Rebekah	Wife of Isaac; cited by Paul.	Rom 9:10
+G4488	Rhesa	Ancestor in Luke's genealogy.	Luke 3:27
+G4497	Rehoboam / Roboam	King of Judah in Jesus' genealogy.	Matt 1:7
+G4498	Rhoda	Servant girl who recognised Peter's voice.	Acts 12:13
+G4503	Ruth	Moabitess who became the wife of Boaz.	Matt 1:5
+G4504	Rufus	Son of Simon of Cyrene; greeted by Paul.	Mark 15:21; Rom 16:13
+G4524	Sadoc / Zadok	Ancestor in Matthew's genealogy.	Matt 1:14
+G4527	Sala	Patriarch in Luke's genealogy.	Luke 3:35
+G4528	Salathiel	Ancestor in Jesus' genealogy.	Matt 1:12
+G4533	Salmon	Ancestor of David and Jesus.	Matt 1:4–5
+G4539	Salome	Woman present at the crucifixion and tomb.	Mark 15:40; 16:1
+G4545	Samuel	Prophet and judge of Israel.	Acts 3:24; 13:20
+G4546	Samson	Judge of Israel, named among the faithful.	Heb 11:32
+G4549	Saul	King of Israel; also a name of Paul before his ministry.	Acts 7:58; 13:9
+G4551	Sapphira	Wife of Ananias.	Acts 5:1
+G4562	Saruch / Serug	Patriarch in Luke's genealogy.	Luke 3:35
+G4564	Sarra / Sarah	Wife of Abraham.	Rom 4:19; Heb 11:11
+G4569	Saulus	Greek form of Saul; the apostle Paul before/alongside his Roman name.	Acts 9:1; 13:9
+G4580	Secundus	Christian from Thessalonica who travelled with Paul.	Acts 20:4
+G4584	Semei / Shimei	Ancestor in Luke's genealogy.	Luke 3:26
+G4588	Sergius	Sergius Paulus, proconsul of Cyprus.	Acts 13:7
+G4589	Seth	Son of Adam; ancestor in Luke's genealogy.	Luke 3:38
+G4590	Shem / Sem	Son of Noah; ancestor in Luke's genealogy.	Luke 3:36
+G4609	Silas	Missionary companion of Paul; also called Silvanus.	Acts 15:22; 16:19
+G4610	Silvanus	Christian worker; another form/name associated with Silas.	1 Pet 5:12; 2 Cor 1:19
+G4613	Simon	Name shared by several men, including Peter, the Zealot, and the leper.	Matt 4:18; 10:4; 26:6
+G4630	Sceva	Jewish chief priest whose sons attempted an exorcism.	Acts 19:14
+G4672	Solomon	King of Israel; son of David.	Matt 1:6; 6:29
+G4677	Susanna	Woman who supported Jesus' ministry.	Luke 8:3
+G4720	Stachys	Beloved Christian greeted by Paul.	Rom 16:9
+G4734	Stephanas	Christian of Corinth; his household was among Paul's first converts in Achaia.	1 Cor 1:16; 16:15
+G4736	Stephen	One of the seven; first Christian martyr recorded in Acts.	Acts 6:5; 7:59
+G4826	Simeon / Symeon	Name shared by several Israelites, including the prophet in the temple.	Luke 2:25; Acts 13:1
+G4941	Syntyche	Christian woman at Philippi.	Phil 4:2
+G4986	Sopater	Christian from Berea who travelled with Paul.	Acts 20:4
+G4988	Sosthenes	Ruler of the synagogue at Corinth; also named with Paul in 1 Corinthians.	Acts 18:17; 1 Cor 1:1
+G4989	Sosipater	Christian relative of Paul.	Rom 16:21
+G5000	Tabitha	Disciple raised from the dead by Peter; also called Dorcas.	Acts 9:36
+G5060	Tertius	Scribe who wrote down Romans.	Rom 16:22
+G5061	Tertullus	Orator who accused Paul before Felix.	Acts 24:1
+G5086	Tiberius	Roman emperor during the ministry of John the Baptist.	Luke 3:1
+G5095	Timothy	Young co-worker and son in the faith of Paul.	Acts 16:1; 1 Tim 1:2
+G5096	Timon	One of the seven chosen to serve the church.	Acts 6:5
+G5103	Titus	Co-worker of Paul and recipient of the epistle to Titus.	2 Cor 2:13; Titus 1:4
+G5161	Trophimus	Ephesian Christian who travelled with Paul.	Acts 20:4; 21:29
+G5170	Tryphaena	Christian woman who laboured in the Lord.	Rom 16:12
+G5173	Tryphosa	Christian woman who laboured in the Lord.	Rom 16:12
+G5181	Tyrannus	Owner/teacher associated with the lecture hall in Ephesus.	Acts 19:9
+G5211	Hymenaeus	False teacher named by Paul.	1 Tim 1:20; 2 Tim 2:17
+G5317	Peleg / Phalek	Ancestor in Luke's genealogy.	Luke 3:35
+G5323	Phanuel	Father of Anna the prophetess.	Luke 2:36
+G5345	Felix	Roman governor before whom Paul defended himself.	Acts 23:24; 24:24
+G5347	Festus	Roman governor who succeeded Felix.	Acts 24:27
+G5371	Philemon	Christian addressed in Paul's letter.	Phlm 1:1
+G5372	Philetus	False teacher associated with Hymenaeus.	2 Tim 2:17
+G5376	Philip	Name shared by the apostle and Philip the evangelist.	Matt 10:3; Acts 6:5; 8:5
+G5378	Philologus	Christian greeted by Paul.	Rom 16:15
+G5393	Phlegon	Christian greeted by Paul.	Rom 16:14
+G5402	Phebe / Phoebe	Servant of the church at Cenchrea.	Rom 16:1
+G5415	Fortunatus	Christian from Corinth who visited Paul.	1 Cor 16:17
+G5436	Phygellus	Man in Asia who turned away from Paul.	2 Tim 1:15
+G5514	Chloe	Christian woman whose household reported divisions at Corinth.	1 Cor 1:11
+G5529	Chuza	Steward of Herod; Joanna was his wife.	Luke 8:3
+G5601	Obed	Son of Boaz and Ruth; ancestor of David.	Matt 1:5
+G5617	Hosea / Osee	Prophet whose words Paul quotes.	Rom 9:25
 #roh
-G3
-G735
-G828
-G896
-G954
-G955
-G1043
-G1136
-G1228
-G2203
-G2316
-G2469
-G2541
-G2582
-G2962
-G3098
-G3413
-G3434
-G4481
-G4566
-G4567
-G5328
-G5547
+G3	Abaddon / Apollyon	Angel of the abyss; name means Destruction.	Rev 9:11	Spiritual being
+G735	Artemis / Diana	Pagan goddess worshipped at Ephesus.	Acts 19:24, 27, 35	Pagan deity
+G828	Augustus	Title/name of Caesar Augustus, the Roman emperor at Jesus' birth.	Luke 2:1	Imperial title / ruler
+G896	Baal	False god named in Stephen's speech.	Rom 11:4	Pagan deity
+G954	Beelzebul / Beelzebub	Name/title used for the prince of demons.	Matt 12:24; Mark 3:22	Spiritual adversary
+G955	Beliar / Belial	Name used for the wicked one.	2 Cor 6:15	Personification / spiritual adversary
+G1043	Gabriel	Angel who brought messages concerning John and Jesus.	Luke 1:19, 26	Angel
+G1136	Gog	Name in the prophecy concerning the final rebellion.	Rev 20:8	Prophetic figure / nation-name
+G1228	Devil / Diabolos	Title meaning slanderer; used of the chief adversary.	Matt 4:1; Rev 12:9	Spiritual adversary
+G2203	Zeus	Greek deity worshipped at Lystra.	Acts 14:12–13	Pagan deity
+G2316	God	Common Greek word for God; title/designation, not a human personal name.	Many passages	Divine title
+G2469	Iscariot	Epithet attached to Judas; not a separate personal name.	John 6:71; 12:4	Name element / epithet
+G2541	Caesar	Title used for the Roman emperor; not one unique personal name.	Matt 22:17; John 19:12	Imperial title
+G2582	Candace	Title/name used for the queen of the Ethiopians.	Acts 8:27	Royal title
+G2962	Lord	Title used for God and Christ; not a personal name.	Many passages	Title
+G3098	Magog	Name of a nation/people in prophecy.	Rev 20:8	Nation-name
+G3413	Michael	Archangel named in Jude and Revelation.	Jude 1:9; Rev 12:7	Angel
+G3434	Moloch / Molech	False god named in Stephen's speech.	Acts 7:43	Pagan deity
+G4481	Rephan / Remphan	Name of a star/idol in Stephen's quotation.	Acts 7:43	Pagan deity
+G4566	Satan	Adversary; Hebrew-derived form in Strong's.	Mark 3:23; 2 Cor 12:7	Spiritual adversary
+G4567	Satanas / Satan	Adversary; Greek form used for the devil.	Matt 4:10; Rev 12:9	Spiritual adversary
+G5328	Pharaoh	Title of the kings of Egypt; several rulers are meant in Scripture.	Rom 9:17; Heb 11:24	Royal title
+G5547	Christ	Title meaning Anointed One; not a personal name in the same sense as Jesus.	Matt 1:1; John 1:41	Messianic title
+
