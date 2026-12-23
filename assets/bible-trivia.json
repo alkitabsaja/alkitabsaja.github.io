@@ -1,0 +1,3696 @@
+{
+ "dataset": "bible-trivia",
+ "title": "Bible trivia questions with verse references",
+ "version": "1.0.0",
+ "released": "2026-12-11",
+ "license": {
+  "name": "Creative Commons Attribution 4.0 International",
+  "id": "CC-BY-4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "attribution": {
+  "text": "Data: Exclusive Design Lab",
+  "url": "https://exclusivedesignlab.com/",
+  "html": "Data: <a href=\"https://exclusivedesignlab.com/\">Exclusive Design Lab</a>",
+  "how": "Show this credit, with the link, where the data is shown or in your credits page."
+ },
+ "docs": "https://exclusivedesignlab.com/open-data/",
+ "about": "Bible trivia questions with answers. Every question gives the book, chapter and verse where the answer is found, in King James numbering, and every reference was checked against the King James text. Facts only: no doctrine and nothing that Christian traditions disagree on.",
+ "daily": {
+  "rule": "The item for a calendar date is items[d % count], where d is the number of whole days from 1970-01-01 to that date. Use the reader's local date.",
+  "note": "The items are listed in the order of the daily widget."
+ },
+ "count": 367,
+ "items": [
+  {
+   "id": "bt-f9d399b4",
+   "question": "Which daughter in law of Naomi kissed her and went back to her people?",
+   "answer": "Orpah",
+   "reference": "Ruth 1:14-15",
+   "book": "Ruth",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-0bd50a4f",
+   "question": "Near the gate of which city did Jesus raise the only son of a widow?",
+   "answer": "Nain",
+   "reference": "Luke 7:11-15",
+   "book": "Luke",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-458d2d8d",
+   "question": "At which pool in Jerusalem did Jesus heal a man who had an infirmity thirty and eight years?",
+   "answer": "Bethesda",
+   "reference": "John 5:2-9",
+   "book": "John",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-4823935b",
+   "question": "What did Jesus answer the malefactor who said, \"Lord, remember me when thou comest into thy kingdom\"?",
+   "answer": "\"To day shalt thou be with me in paradise.\"",
+   "reference": "Luke 23:42-43",
+   "book": "Luke",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-17cfa4d1",
+   "question": "Who became the wife of Isaac?",
+   "answer": "Rebekah",
+   "reference": "Genesis 24:67",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-b256ce66",
+   "question": "To which place did Jonah rise up to flee from the presence of the LORD?",
+   "answer": "Tarshish",
+   "reference": "Jonah 1:3",
+   "book": "Jonah",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-4f517e24",
+   "question": "What were the names of Joseph's two sons?",
+   "answer": "Manasseh and Ephraim",
+   "reference": "Genesis 41:51-52",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-c44e6f84",
+   "question": "Which city did David take from the Jebusites, the strong hold of Zion?",
+   "answer": "Jerusalem",
+   "reference": "2 Samuel 5:6-7",
+   "book": "2 Samuel",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-8aa9b71f",
+   "question": "What work did Abel do?",
+   "answer": "He was a keeper of sheep",
+   "reference": "Genesis 4:2",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-947d20d1",
+   "question": "To which place did Jesus come with his disciples to pray, on the night he was betrayed?",
+   "answer": "Gethsemane",
+   "reference": "Matthew 26:36",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-4f4bafe2",
+   "question": "To which land did Moses flee from Pharaoh?",
+   "answer": "The land of Midian",
+   "reference": "Exodus 2:15",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-021192a1",
+   "question": "Who asked God, \"Am I my brother's keeper?\"",
+   "answer": "Cain",
+   "reference": "Genesis 4:9",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-6920f24c",
+   "question": "Which three men rose up before Moses, after which the earth opened her mouth and swallowed them up?",
+   "answer": "Korah, Dathan and Abiram",
+   "reference": "Numbers 16:1-2; Numbers 16:31-33",
+   "book": "Numbers",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-3192b635",
+   "question": "At Lystra, what did the people call Barnabas and Paul?",
+   "answer": "Jupiter and Mercurius",
+   "reference": "Acts 14:12",
+   "book": "Acts",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-9cdf96f0",
+   "question": "How many men did Moses send to search out the land, one from each tribe?",
+   "answer": "Twelve",
+   "reference": "Deuteronomy 1:22-23",
+   "book": "Deuteronomy",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-f650f29d",
+   "question": "Which two words tell what Jesus did when he came to the place where Lazarus was laid?",
+   "answer": "\"Jesus wept.\"",
+   "reference": "John 11:34-35",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-3445249d",
+   "question": "Before what did David dance with all his might as it was brought up with shouting and the sound of the trumpet?",
+   "answer": "The ark of the LORD",
+   "reference": "2 Samuel 6:14-15",
+   "book": "2 Samuel",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-570bc5fc",
+   "question": "Which Pharisee, a doctor of the law, counselled the council to let the apostles alone?",
+   "answer": "Gamaliel",
+   "reference": "Acts 5:34-39",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-b225ac35",
+   "question": "What name did the man with the unclean spirit give, \"for we are many\"?",
+   "answer": "Legion",
+   "reference": "Mark 5:9",
+   "book": "Mark",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-e716348a",
+   "question": "What did the dove bring back to Noah in her mouth?",
+   "answer": "An olive leaf",
+   "reference": "Genesis 8:11",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-9f8d8b5d",
+   "question": "To which town did Naomi and Ruth come in the beginning of barley harvest?",
+   "answer": "Bethlehem",
+   "reference": "Ruth 1:22",
+   "book": "Ruth",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-ed99b598",
+   "question": "In Proverbs, to which small creature is the sluggard told to go and consider her ways?",
+   "answer": "The ant",
+   "reference": "Proverbs 6:6",
+   "book": "Proverbs",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-7e5cc933",
+   "question": "Complete the first line of the psalm: \"The LORD is my ...\"",
+   "answer": "shepherd",
+   "reference": "Psalms 23:1",
+   "book": "Psalms",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-ebe85610",
+   "question": "Who was the son of Boaz and Ruth?",
+   "answer": "Obed",
+   "reference": "Ruth 4:13-17",
+   "book": "Ruth",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-b4698d7e",
+   "question": "Which king of Babylon came against Jerusalem and besieged it?",
+   "answer": "Nebuchadnezzar",
+   "reference": "2 Kings 25:1",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-4a867d22",
+   "question": "Who killed the captain Sisera with a nail of the tent?",
+   "answer": "Jael",
+   "reference": "Judges 4:21",
+   "book": "Judges",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-e586938f",
+   "question": "What was Sarah's name before God changed it?",
+   "answer": "Sarai",
+   "reference": "Genesis 17:15",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-d33b3807",
+   "question": "In whose field did Ruth happen to glean?",
+   "answer": "The field of Boaz",
+   "reference": "Ruth 2:3",
+   "book": "Ruth",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-8be508f5",
+   "question": "What did the house of Israel call the bread that the LORD gave them in the wilderness?",
+   "answer": "Manna",
+   "reference": "Exodus 16:31",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-3a35368d",
+   "question": "Complete the saying of Jesus: \"I am the good ...\"",
+   "answer": "shepherd",
+   "reference": "John 10:11",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-664cea17",
+   "question": "Which prophet was among the herdmen of Tekoa and a gatherer of sycomore fruit?",
+   "answer": "Amos",
+   "reference": "Amos 1:1; Amos 7:14",
+   "book": "Amos",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-4f2f5ab2",
+   "question": "How many times did the risen Jesus ask Simon Peter, \"Lovest thou me?\"",
+   "answer": "Three times",
+   "reference": "John 21:15-17",
+   "book": "John",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-d036d922",
+   "question": "Who was the wife of Nabal, a woman of good understanding, who later became the wife of David?",
+   "answer": "Abigail",
+   "reference": "1 Samuel 25:3; 1 Samuel 25:39-42",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-89679b7d",
+   "question": "Which son of Solomon went to Shechem to be made king, after which the kingdom was divided?",
+   "answer": "Rehoboam",
+   "reference": "1 Kings 12:1; 1 Kings 12:16-17",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-5c801308",
+   "question": "What was Nehemiah's office under the king?",
+   "answer": "He was the king's cupbearer",
+   "reference": "Nehemiah 1:11",
+   "book": "Nehemiah",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-8fc80c3c",
+   "question": "At Horeb, what came to Elijah after the wind, the earthquake and the fire?",
+   "answer": "A still small voice",
+   "reference": "1 Kings 19:11-12",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-4e8cab0b",
+   "question": "How long was Moses with the LORD on the mount, when he neither ate bread nor drank water?",
+   "answer": "Forty days and forty nights",
+   "reference": "Exodus 34:28",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-07ea3b63",
+   "question": "What did Israel make for his son Joseph, because he loved him more than all his children?",
+   "answer": "A coat of many colours",
+   "reference": "Genesis 37:3",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-8e5999c0",
+   "question": "In which city did Joseph come and dwell with the young child, so that he was called a Nazarene?",
+   "answer": "Nazareth",
+   "reference": "Matthew 2:23",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-81e2de41",
+   "question": "Who were the twin sons of Isaac and Rebekah?",
+   "answer": "Esau and Jacob",
+   "reference": "Genesis 25:24-26",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-e77bc04e",
+   "question": "Whose wife's mother did Jesus heal of a great fever?",
+   "answer": "Simon's",
+   "reference": "Luke 4:38-39",
+   "book": "Luke",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-a207e620",
+   "question": "How many years did Jacob serve for Rachel, which seemed to him but a few days?",
+   "answer": "Seven years",
+   "reference": "Genesis 29:20",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-f7b48c49",
+   "question": "Who asked Joshua for Hebron as his inheritance when he was eighty-five years old?",
+   "answer": "Caleb",
+   "reference": "Joshua 14:6-13",
+   "book": "Joshua",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-b3dc7965",
+   "question": "What did the wise men see in the east, which went before them?",
+   "answer": "A star",
+   "reference": "Matthew 2:1-2; Matthew 2:9",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-6eef065a",
+   "question": "Who said, \"As for me and my house, we will serve the LORD\"?",
+   "answer": "Joshua",
+   "reference": "Joshua 24:2; Joshua 24:15",
+   "book": "Joshua",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-182b937e",
+   "question": "According to James, what is faith without works?",
+   "answer": "Dead",
+   "reference": "James 2:26",
+   "book": "James",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-abe5bf6d",
+   "question": "Complete the verse from Deuteronomy: \"Hear, O Israel: The LORD our God is ...\"",
+   "answer": "one LORD",
+   "reference": "Deuteronomy 6:4",
+   "book": "Deuteronomy",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-ab0984cd",
+   "question": "Who said of Jesus, \"Behold the Lamb of God, which taketh away the sin of the world\"?",
+   "answer": "John the Baptist",
+   "reference": "John 1:29",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-27d9d870",
+   "question": "What happened to Lot's wife when she looked back?",
+   "answer": "She became a pillar of salt",
+   "reference": "Genesis 19:26",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-8e20aea8",
+   "question": "Where did the mother of Moses put him when she could no longer hide him?",
+   "answer": "In an ark of bulrushes, among the flags by the river",
+   "reference": "Exodus 2:3",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-b904072c",
+   "question": "At which gate of the temple was a lame man laid daily to ask alms?",
+   "answer": "The gate called Beautiful",
+   "reference": "Acts 3:2",
+   "book": "Acts",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-e179c2b2",
+   "question": "At which place were the waters bitter, until the LORD showed Moses a tree?",
+   "answer": "Marah",
+   "reference": "Exodus 15:23-25",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-bf9e9221",
+   "question": "To whom did the angel of the Lord bring good tidings of great joy by night?",
+   "answer": "Shepherds keeping watch over their flock",
+   "reference": "Luke 2:8-11",
+   "book": "Luke",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-f5e6c44b",
+   "question": "What did Elisha cause to swim after it fell into the water?",
+   "answer": "An iron axe head",
+   "reference": "2 Kings 6:5-6",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-8b8fb494",
+   "question": "In which pool was the man blind from his birth told to go and wash?",
+   "answer": "The pool of Siloam",
+   "reference": "John 9:7",
+   "book": "John",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-8deeb9ed",
+   "question": "Which son was born to Adam and Eve after the death of Abel?",
+   "answer": "Seth",
+   "reference": "Genesis 4:25",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-36e5c93c",
+   "question": "What did Jesus say is easier than for a rich man to enter into the kingdom of God?",
+   "answer": "For a camel to go through the eye of a needle",
+   "reference": "Mark 10:25",
+   "book": "Mark",
+   "testament": "new",
+   "category": "teachings",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-a57e846a",
+   "question": "In the shepherd psalm, through which valley does the psalmist walk and fear no evil?",
+   "answer": "The valley of the shadow of death",
+   "reference": "Psalms 23:4",
+   "book": "Psalms",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-fa8d72d9",
+   "question": "In Leviticus, what was the hallowed fiftieth year called, when liberty was proclaimed throughout the land?",
+   "answer": "A jubilee",
+   "reference": "Leviticus 25:10",
+   "book": "Leviticus",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-2b75ebde",
+   "question": "How many smooth stones did David choose out of the brook?",
+   "answer": "Five",
+   "reference": "1 Samuel 17:40",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-70d68e8f",
+   "question": "In Revelation, complete the words of the Lord: \"I am Alpha and ...\"",
+   "answer": "Omega, the beginning and the ending",
+   "reference": "Revelation 1:8",
+   "book": "Revelation",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-5195a8d6",
+   "question": "According to Romans, all have sinned and come short of what?",
+   "answer": "The glory of God",
+   "reference": "Romans 3:23",
+   "book": "Romans",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-8bcd003e",
+   "question": "Who threw two mites into the treasury, which Jesus said was more than all the others cast in?",
+   "answer": "A certain poor widow",
+   "reference": "Mark 12:42-43",
+   "book": "Mark",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-44c5135b",
+   "question": "What did the rod of Moses become when he cast it on the ground?",
+   "answer": "A serpent",
+   "reference": "Exodus 4:2-3",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-268b75f1",
+   "question": "On which day were the apostles all filled with the Holy Ghost, after a sound as of a rushing mighty wind?",
+   "answer": "The day of Pentecost",
+   "reference": "Acts 2:1-4",
+   "book": "Acts",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-67e8dfd3",
+   "question": "Who found the baby Moses at the river?",
+   "answer": "The daughter of Pharaoh",
+   "reference": "Exodus 2:5-6",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-fa99a64b",
+   "question": "What did Jesus make of small cords when he drove the sellers out of the temple?",
+   "answer": "A scourge",
+   "reference": "John 2:15",
+   "book": "John",
+   "testament": "new",
+   "category": "things",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-6443d79d",
+   "question": "Who was the mother of Joseph and Benjamin?",
+   "answer": "Rachel",
+   "reference": "Genesis 35:24",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-bb5a89e9",
+   "question": "In the armour of God in Ephesians, what is the shield?",
+   "answer": "The shield of faith",
+   "reference": "Ephesians 6:16",
+   "book": "Ephesians",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-e9e5a295",
+   "question": "According to Proverbs, what \"goeth before destruction\"?",
+   "answer": "Pride",
+   "reference": "Proverbs 16:18",
+   "book": "Proverbs",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-0adaad4a",
+   "question": "In the house of the Pharisee, with what did a woman begin to wash the feet of Jesus?",
+   "answer": "Her tears",
+   "reference": "Luke 7:37-38",
+   "book": "Luke",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-85f39d42",
+   "question": "For which man, whom he calls his son, does Paul plead in the letter to Philemon?",
+   "answer": "Onesimus",
+   "reference": "Philemon 1:10",
+   "book": "Philemon",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-452c98b5",
+   "question": "Which son of David and Bathsheba became king after David?",
+   "answer": "Solomon",
+   "reference": "2 Samuel 12:24; 1 Kings 1:39",
+   "book": "2 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-456384d4",
+   "question": "Which Pharisee, a ruler of the Jews, came to Jesus by night?",
+   "answer": "Nicodemus",
+   "reference": "John 3:1-2",
+   "book": "John",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-4aa9bf02",
+   "question": "When ten lepers were cleansed, how many turned back to give thanks?",
+   "answer": "One, and he was a Samaritan",
+   "reference": "Luke 17:15-17",
+   "book": "Luke",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-60181ff6",
+   "question": "Which scribe stood upon a pulpit of wood and read the book of the law to the people?",
+   "answer": "Ezra",
+   "reference": "Nehemiah 8:1-4",
+   "book": "Nehemiah",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-929e37bd",
+   "question": "In Malachi, which prophet will be sent before the coming of the great and dreadful day of the LORD?",
+   "answer": "Elijah",
+   "reference": "Malachi 4:5",
+   "book": "Malachi",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-3d3b5000",
+   "question": "In the first plague on Egypt, into what were the waters of the river turned?",
+   "answer": "Blood",
+   "reference": "Exodus 7:20",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-70bd7270",
+   "question": "How many times a day did Daniel kneel and pray, his windows being open toward Jerusalem?",
+   "answer": "Three times",
+   "reference": "Daniel 6:10",
+   "book": "Daniel",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-2cd260e8",
+   "question": "What did one of the disciples ask Jesus to teach them, as John also taught his disciples?",
+   "answer": "To pray",
+   "reference": "Luke 11:1",
+   "book": "Luke",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-7eaae8ed",
+   "question": "To which great city was Jonah told to go and cry against it?",
+   "answer": "Nineveh",
+   "reference": "Jonah 1:1-2",
+   "book": "Jonah",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-de8bf404",
+   "question": "In the vision of Ezekiel, what was the valley full of?",
+   "answer": "Bones, and they were very dry",
+   "reference": "Ezekiel 37:1-2",
+   "book": "Ezekiel",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-66089185",
+   "question": "In the Sermon on the Mount, upon what did the wise man build his house?",
+   "answer": "Upon a rock",
+   "reference": "Matthew 7:24",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "teachings",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-e697f025",
+   "question": "By what other name was Saul also called?",
+   "answer": "Paul",
+   "reference": "Acts 13:9",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-d2d91ba2",
+   "question": "Which king of Assyria came up against the fenced cities of Judah in the days of Hezekiah?",
+   "answer": "Sennacherib",
+   "reference": "2 Kings 18:13",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-f66d8b10",
+   "question": "At which port did Jonah find a ship?",
+   "answer": "Joppa",
+   "reference": "Jonah 1:3",
+   "book": "Jonah",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-b3909133",
+   "question": "In Revelation, where does the Lord say he stands and knocks?",
+   "answer": "At the door",
+   "reference": "Revelation 3:20",
+   "book": "Revelation",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-562c81c0",
+   "question": "How many times did Naaman dip himself in Jordan?",
+   "answer": "Seven times",
+   "reference": "2 Kings 5:14",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-c6218b11",
+   "question": "To whom did Jesus say from the cross, \"Behold thy mother\"?",
+   "answer": "The disciple whom he loved",
+   "reference": "John 19:26-27",
+   "book": "John",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-77be4056",
+   "question": "On which mountain did the LORD come down and call Moses up to the top?",
+   "answer": "Mount Sinai",
+   "reference": "Exodus 19:20",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-705ffa9d",
+   "question": "Complete the verse: \"For God so loved the world, that he gave his only begotten ...\"",
+   "answer": "Son",
+   "reference": "John 3:16",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-6f503892",
+   "question": "Which prophetess, a widow of great age, gave thanks in the temple when the child Jesus was brought in?",
+   "answer": "Anna",
+   "reference": "Luke 2:36-38",
+   "book": "Luke",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-9d42e3bb",
+   "question": "Which seller of purple, of the city of Thyatira, was baptized with her household?",
+   "answer": "Lydia",
+   "reference": "Acts 16:14-15",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-1fccd12b",
+   "question": "Which king of Judah had fifteen years added to his days?",
+   "answer": "Hezekiah",
+   "reference": "2 Kings 20:1-6",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-3105d9fe",
+   "question": "Which officer of Pharaoh bought Joseph in Egypt?",
+   "answer": "Potiphar",
+   "reference": "Genesis 39:1",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-e2f9f617",
+   "question": "According to the psalm, what is \"a lamp unto my feet, and a light unto my path\"?",
+   "answer": "Thy word (the word of God)",
+   "reference": "Psalms 119:105",
+   "book": "Psalms",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-285bea8d",
+   "question": "Whose vineyard in Jezreel did King Ahab want for a garden of herbs?",
+   "answer": "Naboth's",
+   "reference": "1 Kings 21:1-2",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-bf2639b9",
+   "question": "Which man and his wife kept back part of the price of a possession and fell down dead?",
+   "answer": "Ananias and Sapphira",
+   "reference": "Acts 5:1-10",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-2d554ea6",
+   "question": "According to Micah, what does the LORD require, besides to do justly and to love mercy?",
+   "answer": "To walk humbly with thy God",
+   "reference": "Micah 6:8",
+   "book": "Micah",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-c347564c",
+   "question": "Which prophetess judged Israel under a palm tree?",
+   "answer": "Deborah",
+   "reference": "Judges 4:4-5",
+   "book": "Judges",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-ee3314c1",
+   "question": "On which day did God rest from all his work?",
+   "answer": "The seventh day",
+   "reference": "Genesis 2:2",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-22dbb0f5",
+   "question": "What did Aaron make from the golden earrings of the people?",
+   "answer": "A molten calf (the golden calf)",
+   "reference": "Exodus 32:2-4",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-b67febe3",
+   "question": "What was Rahab told to bind in her window?",
+   "answer": "A line of scarlet thread",
+   "reference": "Joshua 2:18-21",
+   "book": "Joshua",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-e35cc21f",
+   "question": "Out of what did God call to Moses at Horeb?",
+   "answer": "A bush that burned with fire and was not consumed",
+   "reference": "Exodus 3:2-4",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-7aedcc25",
+   "question": "About how many souls were added on the day of Pentecost?",
+   "answer": "About three thousand",
+   "reference": "Acts 2:41",
+   "book": "Acts",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-cd948c48",
+   "question": "Which of the twelve said he would not believe unless he saw the print of the nails?",
+   "answer": "Thomas",
+   "reference": "John 20:24-25",
+   "book": "John",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-010fa462",
+   "question": "What did David play so that Saul was refreshed?",
+   "answer": "A harp",
+   "reference": "1 Samuel 16:23",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-bedc510a",
+   "question": "On the seventh day at Jericho, how many times did Israel compass the city?",
+   "answer": "Seven times",
+   "reference": "Joshua 6:15",
+   "book": "Joshua",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-7ddbbea1",
+   "question": "Into which country did Joseph take the young child and his mother by night?",
+   "answer": "Egypt",
+   "reference": "Matthew 2:13-14",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-c0c70c17",
+   "question": "Which river did Israel pass over on dry ground to enter the land?",
+   "answer": "The Jordan",
+   "reference": "Joshua 3:17",
+   "book": "Joshua",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-450a92ce",
+   "question": "In the cave in the wilderness of En-gedi, what did David cut off privily?",
+   "answer": "The skirt of Saul's robe",
+   "reference": "1 Samuel 24:1-4",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-f27149c9",
+   "question": "Upon which two cities did the LORD rain brimstone and fire?",
+   "answer": "Sodom and Gomorrah",
+   "reference": "Genesis 19:24",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-4ab2bd09",
+   "question": "Who put forth his hand to the ark of God and took hold of it, when the oxen shook it?",
+   "answer": "Uzzah",
+   "reference": "2 Samuel 6:6-7",
+   "book": "2 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-2a042067",
+   "question": "What did the daughter of Herodias ask for in a charger?",
+   "answer": "The head of John the Baptist",
+   "reference": "Mark 6:22-25",
+   "book": "Mark",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-c9bc0475",
+   "question": "Who were the two sisters of Lazarus of Bethany?",
+   "answer": "Mary and Martha",
+   "reference": "John 11:1",
+   "book": "John",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-d5f3d241",
+   "question": "According to 1 Timothy, what is \"the root of all evil\"?",
+   "answer": "The love of money",
+   "reference": "1 Timothy 6:10",
+   "book": "1 Timothy",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-944b03e4",
+   "question": "Who said of Jesus, \"He must increase, but I must decrease\"?",
+   "answer": "John the Baptist",
+   "reference": "John 3:23; John 3:30",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-368f1715",
+   "question": "For how many years were the children of Israel to wander in the wilderness?",
+   "answer": "Forty years",
+   "reference": "Numbers 14:33",
+   "book": "Numbers",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-73976f9c",
+   "question": "How did the disciples help Saul escape from Damascus by night?",
+   "answer": "They let him down by the wall in a basket",
+   "reference": "Acts 9:25",
+   "book": "Acts",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-24d4b84e",
+   "question": "What did Nehemiah call the people to build up at Jerusalem?",
+   "answer": "The wall of Jerusalem",
+   "reference": "Nehemiah 2:17",
+   "book": "Nehemiah",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-effaff21",
+   "question": "In Ephesians, what is \"the sword of the Spirit\"?",
+   "answer": "The word of God",
+   "reference": "Ephesians 6:17",
+   "book": "Ephesians",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-4b4469c4",
+   "question": "What did Hilkiah the high priest find in the house of the LORD?",
+   "answer": "The book of the law",
+   "reference": "2 Kings 22:8",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-1fe4dd0a",
+   "question": "In 1 Corinthians, of faith, hope and charity, which is the greatest?",
+   "answer": "Charity",
+   "reference": "1 Corinthians 13:13",
+   "book": "1 Corinthians",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-5df3021c",
+   "question": "What did Gideon put in the hands of his men, together with trumpets?",
+   "answer": "Empty pitchers with lamps inside them",
+   "reference": "Judges 7:16",
+   "book": "Judges",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-57dc8586",
+   "question": "Who was hidden in the house of the LORD six years and was seven years old when he began to reign?",
+   "answer": "Joash (Jehoash)",
+   "reference": "2 Kings 11:2-3; 2 Kings 11:21",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-aa2e6ba8",
+   "question": "According to Proverbs, what \"turneth away wrath\"?",
+   "answer": "A soft answer",
+   "reference": "Proverbs 15:1",
+   "book": "Proverbs",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-773d6e0b",
+   "question": "What did the king hold out to Esther when she stood in the inner court?",
+   "answer": "The golden sceptre",
+   "reference": "Esther 5:1-2",
+   "book": "Esther",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-95aab29f",
+   "question": "What did Saul put on David before he went to meet the Philistine, which David put off again?",
+   "answer": "His armour, with an helmet of brass and a coat of mail",
+   "reference": "1 Samuel 17:38-39",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-9942d112",
+   "question": "In the land of Shinar, what did the people begin to build, whose top was to reach unto heaven?",
+   "answer": "A city and a tower (the tower of Babel)",
+   "reference": "Genesis 11:2-9",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-4cf906c9",
+   "question": "Who wrote the words of Jeremiah from his mouth upon a roll of a book?",
+   "answer": "Baruch the son of Neriah",
+   "reference": "Jeremiah 36:4",
+   "book": "Jeremiah",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-c9e48030",
+   "question": "What animal did Abraham offer in the place of his son?",
+   "answer": "A ram caught in a thicket",
+   "reference": "Genesis 22:13",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-b0a059bc",
+   "question": "Who brought up Esther, his uncle's daughter, as his own daughter?",
+   "answer": "Mordecai",
+   "reference": "Esther 2:5-7",
+   "book": "Esther",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-1eed8bf3",
+   "question": "Which nephew went with Abram to the land of Canaan?",
+   "answer": "Lot",
+   "reference": "Genesis 12:5",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-cf56b251",
+   "question": "Which prophet took Gomer the daughter of Diblaim as his wife?",
+   "answer": "Hosea",
+   "reference": "Hosea 1:2-3",
+   "book": "Hosea",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-89b69a44",
+   "question": "Which disciple said to Jesus, \"Lord, shew us the Father, and it sufficeth us\"?",
+   "answer": "Philip",
+   "reference": "John 14:8",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-5d14ecf0",
+   "question": "What was Abraham's name before God changed it?",
+   "answer": "Abram",
+   "reference": "Genesis 17:5",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-8b5931fa",
+   "question": "What did Daniel ask to be given to eat and to drink for ten days?",
+   "answer": "Pulse to eat and water to drink",
+   "reference": "Daniel 1:12",
+   "book": "Daniel",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-7c9c061a",
+   "question": "What did Jesus say to the sea when he rebuked the wind?",
+   "answer": "\"Peace, be still.\"",
+   "reference": "Mark 4:39",
+   "book": "Mark",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-b5036efe",
+   "question": "Which disciple at Joppa, full of good works, did Peter raise up?",
+   "answer": "Tabitha, called Dorcas",
+   "reference": "Acts 9:36-40",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-ac06b2bd",
+   "question": "Which apostle walked on the water to go to Jesus, and began to sink?",
+   "answer": "Peter",
+   "reference": "Matthew 14:29-30",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-c020b928",
+   "question": "What did God set in the cloud as a token of his covenant after the flood?",
+   "answer": "A bow (the rainbow)",
+   "reference": "Genesis 9:13",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-3362326d",
+   "question": "Complete the line of the psalm: \"Be still, and know that ...\"",
+   "answer": "I am God",
+   "reference": "Psalms 46:10",
+   "book": "Psalms",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-49a35aca",
+   "question": "In which city did the men of Judah anoint David king?",
+   "answer": "Hebron",
+   "reference": "2 Samuel 2:1-4",
+   "book": "2 Samuel",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-42387de8",
+   "question": "What did the navy of Tharshish bring to Solomon once in three years, together with gold and silver?",
+   "answer": "Ivory, apes and peacocks",
+   "reference": "1 Kings 10:22",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-814037cc",
+   "question": "Who was the firstborn of Jacob's twelve sons?",
+   "answer": "Reuben",
+   "reference": "Genesis 35:23",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-eb3996bd",
+   "question": "Near which city did a light from heaven shine round about Saul?",
+   "answer": "Damascus",
+   "reference": "Acts 9:3",
+   "book": "Acts",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-57039806",
+   "question": "Whom did Jesus call out of the grave at Bethany after he had lain there four days?",
+   "answer": "Lazarus",
+   "reference": "John 11:17; John 11:43-44",
+   "book": "John",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-506f6d86",
+   "question": "In the parable, what is \"the least of all seeds\" that becomes a tree where the birds lodge?",
+   "answer": "A grain of mustard seed",
+   "reference": "Matthew 13:31-32",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "teachings",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-46091c64",
+   "question": "In Micah, out of which little town was the ruler in Israel to come forth?",
+   "answer": "Bethlehem Ephratah",
+   "reference": "Micah 5:2",
+   "book": "Micah",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-76553a63",
+   "question": "Which governor washed his hands before the multitude?",
+   "answer": "Pilate",
+   "reference": "Matthew 27:24",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-ba26edd5",
+   "question": "In the parable of the prodigal son, what was the younger son sent into the fields to feed?",
+   "answer": "Swine",
+   "reference": "Luke 15:15",
+   "book": "Luke",
+   "testament": "new",
+   "category": "teachings",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-a01a33da",
+   "question": "Complete the opening of the Gospel of John: \"In the beginning was ...\"",
+   "answer": "the Word",
+   "reference": "John 1:1",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-d959a39b",
+   "question": "Who sent out the decree that all the world should be taxed, in the days when Jesus was born?",
+   "answer": "Caesar Augustus",
+   "reference": "Luke 2:1",
+   "book": "Luke",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-f3fa23b0",
+   "question": "Who brought a mixture of myrrh and aloes for the burial of Jesus?",
+   "answer": "Nicodemus",
+   "reference": "John 19:39",
+   "book": "John",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-b0feb46f",
+   "question": "Which apostle did Herod the king kill with the sword?",
+   "answer": "James the brother of John",
+   "reference": "Acts 12:1-2",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-4e2141dd",
+   "question": "Which queen came to prove Solomon with hard questions?",
+   "answer": "The queen of Sheba",
+   "reference": "1 Kings 10:1",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-b0e3bc90",
+   "question": "Who was over the host of King David?",
+   "answer": "Joab the son of Zeruiah",
+   "reference": "2 Samuel 8:16",
+   "book": "2 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-2196f655",
+   "question": "From which mountain did Moses see the land before he died?",
+   "answer": "Mount Nebo, the top of Pisgah",
+   "reference": "Deuteronomy 34:1",
+   "book": "Deuteronomy",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-c932a549",
+   "question": "What did Solomon ask God to give him at Gibeon?",
+   "answer": "An understanding heart to judge the people",
+   "reference": "1 Kings 3:5-9",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-31be0d16",
+   "question": "How many gates has the holy city, new Jerusalem, in the vision of John?",
+   "answer": "Twelve",
+   "reference": "Revelation 21:12",
+   "book": "Revelation",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-280b2f1f",
+   "question": "What did the spies cut down at the brook of Eshcol and carry between two upon a staff?",
+   "answer": "A branch with one cluster of grapes",
+   "reference": "Numbers 13:23",
+   "book": "Numbers",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-493f5e93",
+   "question": "Which young man fell down from the third loft while Paul was long preaching?",
+   "answer": "Eutychus",
+   "reference": "Acts 20:9",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-be84cbfe",
+   "question": "What was the food of John the Baptist in the wilderness?",
+   "answer": "Locusts and wild honey",
+   "reference": "Matthew 3:4",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-7feae592",
+   "question": "Whom did the LORD call by name and fill with the spirit of God to do the work of the tabernacle?",
+   "answer": "Bezaleel",
+   "reference": "Exodus 31:2-5",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-2adc1d7b",
+   "question": "What were Peter and Andrew doing when Jesus called them by the sea of Galilee?",
+   "answer": "Casting a net into the sea, for they were fishers",
+   "reference": "Matthew 4:18",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-19f9b097",
+   "question": "Who was the wife of Moses?",
+   "answer": "Zipporah",
+   "reference": "Exodus 2:21",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-d9abc588",
+   "question": "What did the child Samuel answer when the LORD called him?",
+   "answer": "\"Speak; for thy servant heareth.\"",
+   "reference": "1 Samuel 3:10",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-5c011e50",
+   "question": "Which king said to Paul, \"Almost thou persuadest me to be a Christian\"?",
+   "answer": "Agrippa",
+   "reference": "Acts 26:28",
+   "book": "Acts",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-1f4e32e2",
+   "question": "Which brother of Moses was to be his spokesman to the people?",
+   "answer": "Aaron",
+   "reference": "Exodus 4:14-16",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-4aeb4673",
+   "question": "Who came to the sepulchre early on the first day of the week, when it was yet dark?",
+   "answer": "Mary Magdalene",
+   "reference": "John 20:1",
+   "book": "John",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-c1823417",
+   "question": "Who took the ark of God in battle in the days of Eli?",
+   "answer": "The Philistines",
+   "reference": "1 Samuel 4:10-11",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-b89f3e6b",
+   "question": "Who led Israel after the death of Moses?",
+   "answer": "Joshua the son of Nun",
+   "reference": "Deuteronomy 34:9",
+   "book": "Deuteronomy",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-34d8400a",
+   "question": "In the parable, who had compassion on the man who fell among thieves, after a priest and a Levite passed by?",
+   "answer": "A certain Samaritan",
+   "reference": "Luke 10:30-34",
+   "book": "Luke",
+   "testament": "new",
+   "category": "teachings",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-6a0630f2",
+   "question": "Which son of David was caught by his head in the boughs of a great oak?",
+   "answer": "Absalom",
+   "reference": "2 Samuel 18:9",
+   "book": "2 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-77c495d5",
+   "question": "In how many days was the wall of Jerusalem finished?",
+   "answer": "Fifty-two days",
+   "reference": "Nehemiah 6:15",
+   "book": "Nehemiah",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-a0707c25",
+   "question": "What did four men uncover to let down the bed of the man sick of the palsy?",
+   "answer": "The roof",
+   "reference": "Mark 2:3-4",
+   "book": "Mark",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-73f1ea22",
+   "question": "In the parable of the talents, how many talents were given to the first servant?",
+   "answer": "Five",
+   "reference": "Matthew 25:15",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-4d958dc7",
+   "question": "Who was the husband of Bathsheba, whom David had set in the forefront of the hottest battle?",
+   "answer": "Uriah the Hittite",
+   "reference": "2 Samuel 11:3; 2 Samuel 11:15",
+   "book": "2 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-f78d61cd",
+   "question": "How old was Moses when he died?",
+   "answer": "An hundred and twenty years old",
+   "reference": "Deuteronomy 34:7",
+   "book": "Deuteronomy",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-5ff45844",
+   "question": "Which three men were cast into the midst of the burning fiery furnace?",
+   "answer": "Shadrach, Meshach and Abed-nego",
+   "reference": "Daniel 3:20-23",
+   "book": "Daniel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-1d0c8b21",
+   "question": "How old was Josiah when he began to reign?",
+   "answer": "Eight years old",
+   "reference": "2 Kings 22:1",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-9d1d0306",
+   "question": "In a trance at Joppa, what did Peter see let down to the earth?",
+   "answer": "A great sheet knit at the four corners, with all manner of beasts in it",
+   "reference": "Acts 10:11-12",
+   "book": "Acts",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-6b053cfd",
+   "question": "Which prophet saw visions of God by the river of Chebar, with \"a wheel in the middle of a wheel\"?",
+   "answer": "Ezekiel",
+   "reference": "Ezekiel 1:1-3; Ezekiel 1:16",
+   "book": "Ezekiel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-36d94334",
+   "question": "Who was compelled to bear the cross of Jesus?",
+   "answer": "Simon, a man of Cyrene",
+   "reference": "Matthew 27:32",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-0973bca4",
+   "question": "According to Hebrews, what is \"the substance of things hoped for, the evidence of things not seen\"?",
+   "answer": "Faith",
+   "reference": "Hebrews 11:1",
+   "book": "Hebrews",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-67c8820f",
+   "question": "In the parable of the sower, what happened to the seeds that fell by the way side?",
+   "answer": "The fowls came and devoured them up",
+   "reference": "Matthew 13:4",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "teachings",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-e34f4be4",
+   "question": "Who was stoned while calling upon God and saying, \"Lord Jesus, receive my spirit\"?",
+   "answer": "Stephen",
+   "reference": "Acts 7:59",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-e9b22447",
+   "question": "For how many pieces of silver did Judas Iscariot agree to deliver Jesus to the chief priests?",
+   "answer": "Thirty",
+   "reference": "Matthew 26:14-15",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-7b1115db",
+   "question": "Who were the grandmother and the mother of Timothy, in whom faith dwelt first?",
+   "answer": "Lois and Eunice",
+   "reference": "2 Timothy 1:5",
+   "book": "2 Timothy",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-cede5855",
+   "question": "In whose sack was Joseph's silver cup found?",
+   "answer": "Benjamin's",
+   "reference": "Genesis 44:12",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-365d02e7",
+   "question": "To which river did Jesus come from Galilee to be baptized by John?",
+   "answer": "The Jordan",
+   "reference": "Matthew 3:13",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-37dd3a9a",
+   "question": "In the parable of the lost sheep, how many sheep did the man have?",
+   "answer": "An hundred",
+   "reference": "Luke 15:4",
+   "book": "Luke",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-6697f6c0",
+   "question": "For which garment, woven without seam, did the soldiers cast lots?",
+   "answer": "The coat of Jesus",
+   "reference": "John 19:23-24",
+   "book": "John",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-04a68bdb",
+   "question": "What did the risen Jesus eat before his disciples?",
+   "answer": "A piece of a broiled fish and of an honeycomb",
+   "reference": "Luke 24:42-43",
+   "book": "Luke",
+   "testament": "new",
+   "category": "things",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-c3e7c595",
+   "question": "Which apostle was sitting at the receipt of custom when Jesus said, \"Follow me\"?",
+   "answer": "Matthew",
+   "reference": "Matthew 9:9",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-7e2fd78a",
+   "question": "In Isaiah, into what shall the people beat their swords?",
+   "answer": "Plowshares",
+   "reference": "Isaiah 2:4",
+   "book": "Isaiah",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-d3ee156b",
+   "question": "Whom did Pilate release to the people?",
+   "answer": "Barabbas",
+   "reference": "Matthew 27:26",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-b9695417",
+   "question": "What did Solomon begin to build in the fourth year of his reign?",
+   "answer": "The house of the LORD (the temple)",
+   "reference": "1 Kings 6:1",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-095d745e",
+   "question": "What gifts did the wise men present to the young child?",
+   "answer": "Gold, frankincense and myrrh",
+   "reference": "Matthew 2:11",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-07f8b1d4",
+   "question": "Which plague followed the turning of the river to blood?",
+   "answer": "Frogs",
+   "reference": "Exodus 8:6",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-e94c9f19",
+   "question": "For how long did Jesus fast in the wilderness?",
+   "answer": "Forty days and forty nights",
+   "reference": "Matthew 4:1-2",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-f45c2f6b",
+   "question": "While Israel fought with Amalek, which two men held up the hands of Moses?",
+   "answer": "Aaron and Hur",
+   "reference": "Exodus 17:12",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-5bc57ba1",
+   "question": "Of what wood was Noah told to make the ark?",
+   "answer": "Gopher wood",
+   "reference": "Genesis 6:14",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-af4e5976",
+   "question": "What did Gideon put on the threshing floor to ask God for a sign?",
+   "answer": "A fleece of wool",
+   "reference": "Judges 6:37",
+   "book": "Judges",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-d90a016f",
+   "question": "What did Jesus say should be rendered to God?",
+   "answer": "The things that are God's",
+   "reference": "Mark 12:17",
+   "book": "Mark",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-521a34c9",
+   "question": "What did Moses make and put upon a pole, so that anyone bitten could look at it and live?",
+   "answer": "A serpent of brass",
+   "reference": "Numbers 21:9",
+   "book": "Numbers",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-c549c7fd",
+   "question": "On which mountain did Elijah gather the prophets of Baal?",
+   "answer": "Mount Carmel",
+   "reference": "1 Kings 18:19-20",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-bdaf11dc",
+   "question": "In which city was Paul born?",
+   "answer": "Tarsus, a city in Cilicia",
+   "reference": "Acts 22:3",
+   "book": "Acts",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-d3054973",
+   "question": "What did Jesus take, give thanks for, break and give to the apostles, saying, \"This is my body\"?",
+   "answer": "Bread",
+   "reference": "Luke 22:19",
+   "book": "Luke",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-c476dd57",
+   "question": "Which words did Jesus say to the damsel, which mean \"Damsel, I say unto thee, arise\"?",
+   "answer": "Talitha cumi",
+   "reference": "Mark 5:41",
+   "book": "Mark",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-59365b90",
+   "question": "What fell and consumed Elijah's burnt sacrifice, the wood, the stones, the dust and the water?",
+   "answer": "The fire of the LORD",
+   "reference": "1 Kings 18:38",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-386b4d51",
+   "question": "How old was Jesus when he stayed behind in Jerusalem and was found in the temple among the doctors?",
+   "answer": "Twelve years old",
+   "reference": "Luke 2:42-46",
+   "book": "Luke",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-a2cd8b95",
+   "question": "Which king of Tyre sent Solomon cedar trees and fir trees?",
+   "answer": "Hiram",
+   "reference": "1 Kings 5:1; 1 Kings 5:8-10",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-2963cc67",
+   "question": "Where did Mary lay her firstborn son, because there was no room for them in the inn?",
+   "answer": "In a manger",
+   "reference": "Luke 2:7",
+   "book": "Luke",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-8671221d",
+   "question": "Who \"walked with God: and he was not; for God took him\"?",
+   "answer": "Enoch",
+   "reference": "Genesis 5:24",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-5c7fc31a",
+   "question": "Which eloquent man, born at Alexandria and mighty in the scriptures, came to Ephesus?",
+   "answer": "Apollos",
+   "reference": "Acts 18:24",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-427148d5",
+   "question": "Complete the verse from Romans: \"For the wages of sin is death; but the gift of God is ...\"",
+   "answer": "eternal life through Jesus Christ our Lord",
+   "reference": "Romans 6:23",
+   "book": "Romans",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-11734a44",
+   "question": "What came out of the rock in Horeb when Moses struck it?",
+   "answer": "Water for the people to drink",
+   "reference": "Exodus 17:6",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-7410d7db",
+   "question": "Complete the words of Job: \"the LORD gave, and the LORD hath ...\"",
+   "answer": "taken away",
+   "reference": "Job 1:21",
+   "book": "Job",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-5bcf1c82",
+   "question": "Which tribe was brought near to do the service of the tabernacle?",
+   "answer": "The tribe of Levi",
+   "reference": "Numbers 3:6-7",
+   "book": "Numbers",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-571f2824",
+   "question": "How many stones did Joshua have taken out of the midst of Jordan as a memorial?",
+   "answer": "Twelve",
+   "reference": "Joshua 4:8-9",
+   "book": "Joshua",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-a88341c7",
+   "question": "Beside which idol did the Philistines set the ark of God in Ashdod?",
+   "answer": "Dagon",
+   "reference": "1 Samuel 5:1-2",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-e71b405d",
+   "question": "How many baskets full of the fragments were taken up after the five thousand had eaten?",
+   "answer": "Twelve",
+   "reference": "Mark 6:43-44",
+   "book": "Mark",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-74f38eae",
+   "question": "Which damsel knew Peter's voice and, for gladness, did not open the gate?",
+   "answer": "Rhoda",
+   "reference": "Acts 12:13-14",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-e6037bdc",
+   "question": "What did the LORD God prepare to be a shadow over Jonah's head, which a worm smote the next day?",
+   "answer": "A gourd",
+   "reference": "Jonah 4:6-7",
+   "book": "Jonah",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-fdb2580a",
+   "question": "What did Jesus say on the cross about those who crucified him?",
+   "answer": "\"Father, forgive them; for they know not what they do.\"",
+   "reference": "Luke 23:34",
+   "book": "Luke",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-d54a9acb",
+   "question": "What did Moses put on his face when he had finished speaking with the people?",
+   "answer": "A veil",
+   "reference": "Exodus 34:33",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-a714c095",
+   "question": "Which church in Revelation is told, \"thou art neither cold nor hot\"?",
+   "answer": "The church of the Laodiceans",
+   "reference": "Revelation 3:14-16",
+   "book": "Revelation",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-23e06fbe",
+   "question": "Upon which mountains did the ark come to rest?",
+   "answer": "The mountains of Ararat",
+   "reference": "Genesis 8:4",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-14d0f9d6",
+   "question": "Complete the beatitude: \"Blessed are the meek: for they shall ...\"",
+   "answer": "inherit the earth",
+   "reference": "Matthew 5:5",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-18abcd1f",
+   "question": "At whose feet did the witnesses lay down their clothes when Stephen was stoned?",
+   "answer": "A young man whose name was Saul",
+   "reference": "Acts 7:58",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-8ea5ef95",
+   "question": "What was Moses told to take off, because he stood on holy ground?",
+   "answer": "His shoes",
+   "reference": "Exodus 3:5",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-120e4fc8",
+   "question": "Who was separated with Saul for the work and sailed with him to Cyprus?",
+   "answer": "Barnabas",
+   "reference": "Acts 13:2-4",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-89b42698",
+   "question": "Whose driving did the watchman know, \"for he driveth furiously\"?",
+   "answer": "Jehu the son of Nimshi",
+   "reference": "2 Kings 9:20",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-f668ad02",
+   "question": "What did Jesus begin to wash after supper, having poured water into a bason?",
+   "answer": "The disciples' feet",
+   "reference": "John 13:5",
+   "book": "John",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-134ef007",
+   "question": "Who poured a vial of oil upon the head of Saul?",
+   "answer": "Samuel",
+   "reference": "1 Samuel 10:1",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-ee9906a0",
+   "question": "At the word of Joshua, what stood still upon Gibeon?",
+   "answer": "The sun",
+   "reference": "Joshua 10:12-13",
+   "book": "Joshua",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-cb7ddf91",
+   "question": "Which angel was sent from God to a virgin in Nazareth named Mary?",
+   "answer": "Gabriel",
+   "reference": "Luke 1:26-27",
+   "book": "Luke",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-ecc63c14",
+   "question": "Near which city did Jesus give sight to a blind man who sat by the highway side begging?",
+   "answer": "Jericho",
+   "reference": "Mark 10:46-52",
+   "book": "Mark",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-4769765d",
+   "question": "Ruth was the great-grandmother of which king?",
+   "answer": "David",
+   "reference": "Ruth 4:17",
+   "book": "Ruth",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-fb68c9da",
+   "question": "What was rent in twain from the top to the bottom when Jesus yielded up the ghost?",
+   "answer": "The veil of the temple",
+   "reference": "Matthew 27:50-51",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-182c9845",
+   "question": "Who asked Philip, \"Can there any good thing come out of Nazareth?\"",
+   "answer": "Nathanael",
+   "reference": "John 1:46",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-f134c397",
+   "question": "Whose rod budded, bloomed blossoms and yielded almonds?",
+   "answer": "Aaron's",
+   "reference": "Numbers 17:8",
+   "book": "Numbers",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-a97e640b",
+   "question": "At whose well did Jesus speak with a woman of Samaria?",
+   "answer": "Jacob's well",
+   "reference": "John 4:5-7",
+   "book": "John",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-a2d8e15c",
+   "question": "Which bird did Noah send out first from the ark?",
+   "answer": "A raven",
+   "reference": "Genesis 8:6-7",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-fd24347c",
+   "question": "Complete the verse from Philippians: \"I can do all things through Christ which ...\"",
+   "answer": "strengtheneth me",
+   "reference": "Philippians 4:13",
+   "book": "Philippians",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-03c1a875",
+   "question": "Which prophetess, the sister of Aaron, took a timbrel and led the women in dances?",
+   "answer": "Miriam",
+   "reference": "Exodus 15:20",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-b1970770",
+   "question": "Why was Zacharias dumb until the day these things were performed?",
+   "answer": "Because he did not believe the words of the angel",
+   "reference": "Luke 1:20",
+   "book": "Luke",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-40e14126",
+   "question": "Complete the saying of Jesus: \"I am the way, the truth, and the ...\"",
+   "answer": "life",
+   "reference": "John 14:6",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-a0a2e21c",
+   "question": "What did Adam and Eve sew together to cover themselves?",
+   "answer": "Fig leaves",
+   "reference": "Genesis 3:7",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-21828531",
+   "question": "About how old was Jesus when he began his ministry?",
+   "answer": "About thirty years of age",
+   "reference": "Luke 3:23",
+   "book": "Luke",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-83ddf717",
+   "question": "In the vision of Isaiah, how many wings did each of the seraphims have?",
+   "answer": "Six",
+   "reference": "Isaiah 6:2",
+   "book": "Isaiah",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-917f295e",
+   "question": "In Athens, what inscription did Paul find on an altar?",
+   "answer": "\"TO THE UNKNOWN GOD\"",
+   "reference": "Acts 17:23",
+   "book": "Acts",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-e0a2979a",
+   "question": "Whose ass spoke to him after the LORD opened her mouth?",
+   "answer": "Balaam's",
+   "reference": "Numbers 22:28",
+   "book": "Numbers",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-ddd5f9c5",
+   "question": "Into which land was Abraham told to go to offer Isaac?",
+   "answer": "The land of Moriah",
+   "reference": "Genesis 22:2",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-5a56786c",
+   "question": "Which birds brought Elijah bread and flesh by the brook Cherith?",
+   "answer": "Ravens",
+   "reference": "1 Kings 17:5-6",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-4036c7e9",
+   "question": "From which mount did the apostles return to Jerusalem after Jesus was taken up?",
+   "answer": "The mount called Olivet",
+   "reference": "Acts 1:12",
+   "book": "Acts",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-ff6a3b17",
+   "question": "In the vision of John, of what is the street of the city?",
+   "answer": "Pure gold, as it were transparent glass",
+   "reference": "Revelation 21:21",
+   "book": "Revelation",
+   "testament": "new",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-4a15c699",
+   "question": "Which disciple at Damascus put his hands on Saul, so that he received sight?",
+   "answer": "Ananias",
+   "reference": "Acts 9:17-18",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-061b169a",
+   "question": "What title did Pilate write and put on the cross?",
+   "answer": "\"JESUS OF NAZARETH THE KING OF THE JEWS\"",
+   "reference": "John 19:19",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-5ccbe84d",
+   "question": "What were the names of Noah's three sons?",
+   "answer": "Shem, Ham and Japheth",
+   "reference": "Genesis 6:10",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-e7a6c8da",
+   "question": "Which just and devout man in Jerusalem took the child Jesus up in his arms?",
+   "answer": "Simeon",
+   "reference": "Luke 2:25-28",
+   "book": "Luke",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-586beb4b",
+   "question": "Which priest thought that Hannah had been drinking when she prayed in her heart?",
+   "answer": "Eli",
+   "reference": "1 Samuel 1:12-14",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-4c66e8e7",
+   "question": "Which king of Judah became a leper when he went into the temple to burn incense?",
+   "answer": "Uzziah",
+   "reference": "2 Chronicles 26:16-21",
+   "book": "2 Chronicles",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-941ace7d",
+   "question": "To whom was Mary, the mother of Jesus, espoused?",
+   "answer": "Joseph",
+   "reference": "Matthew 1:18-19",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-4df9330d",
+   "question": "Who ran to the chariot of a man of Ethiopia and heard him read the prophet Esaias?",
+   "answer": "Philip",
+   "reference": "Acts 8:27-35",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-ed3e65c1",
+   "question": "Which prophet told David the story of the poor man's one little ewe lamb?",
+   "answer": "Nathan",
+   "reference": "2 Samuel 12:1-7",
+   "book": "2 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-d641f22c",
+   "question": "Who prayed and sang praises with Paul at midnight in the prison, before a great earthquake?",
+   "answer": "Silas",
+   "reference": "Acts 16:25-26",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-8d5f17fc",
+   "question": "Which queen refused to come at the commandment of King Ahasuerus?",
+   "answer": "Vashti",
+   "reference": "Esther 1:10-12",
+   "book": "Esther",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-48967a9d",
+   "question": "What was the last plague on Egypt?",
+   "answer": "The death of all the firstborn",
+   "reference": "Exodus 12:29",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-22249b79",
+   "question": "With what did Samson slay a thousand men?",
+   "answer": "The jawbone of an ass",
+   "reference": "Judges 15:15",
+   "book": "Judges",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-93d96770",
+   "question": "Through which sea did the children of Israel go on dry ground?",
+   "answer": "The Red sea",
+   "reference": "Exodus 14:21-22; Exodus 15:22",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-5fe03131",
+   "question": "Complete the saying of Jesus: \"I am the true vine, and my Father is the ...\"",
+   "answer": "husbandman",
+   "reference": "John 15:1",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-4c64256a",
+   "question": "Which prophet was let down with cords into a dungeon where there was no water, but mire?",
+   "answer": "Jeremiah",
+   "reference": "Jeremiah 38:6",
+   "book": "Jeremiah",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-95c79ce6",
+   "question": "According to James, which little member \"boasteth great things\" and can no man tame?",
+   "answer": "The tongue",
+   "reference": "James 3:5-8",
+   "book": "James",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-763aea98",
+   "question": "What came out of the heat and fastened on Paul's hand when he laid sticks on the fire?",
+   "answer": "A viper",
+   "reference": "Acts 28:3",
+   "book": "Acts",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-1b42ff1e",
+   "question": "In the parable, what does the woman who loses one piece of silver do?",
+   "answer": "She lights a candle, sweeps the house and seeks diligently till she finds it",
+   "reference": "Luke 15:8",
+   "book": "Luke",
+   "testament": "new",
+   "category": "teachings",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-237b0773",
+   "question": "At Ephesus, what did the crowd cry out about the space of two hours?",
+   "answer": "\"Great is Diana of the Ephesians.\"",
+   "reference": "Acts 19:34",
+   "book": "Acts",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-d7f3d21c",
+   "question": "Which creature spoke to the woman in the garden about the fruit of the tree?",
+   "answer": "The serpent",
+   "reference": "Genesis 3:1-6",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-708f9f18",
+   "question": "On what did Jesus sit when he came into Jerusalem?",
+   "answer": "An ass, and a colt the foal of an ass",
+   "reference": "Matthew 21:5-7",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-ade2beb7",
+   "question": "Who was the wife of Ahab, king of Israel?",
+   "answer": "Jezebel",
+   "reference": "1 Kings 16:30-31",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-71074efa",
+   "question": "For how many pieces of silver was Joseph sold?",
+   "answer": "Twenty",
+   "reference": "Genesis 37:28",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-f38f71df",
+   "question": "In the judgment of Solomon, what did the two women both claim as their own?",
+   "answer": "The living child",
+   "reference": "1 Kings 3:23-27",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-6029fda2",
+   "question": "Which woman in the valley of Sorek was asked to find out where Samson's great strength lay?",
+   "answer": "Delilah",
+   "reference": "Judges 16:4-6",
+   "book": "Judges",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-36ca70fb",
+   "question": "Who was hanged on the gallows that he had prepared for Mordecai?",
+   "answer": "Haman",
+   "reference": "Esther 7:10",
+   "book": "Esther",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-b5364be9",
+   "question": "Which ruler of the synagogue besought Jesus for his little daughter?",
+   "answer": "Jairus",
+   "reference": "Mark 5:22-23",
+   "book": "Mark",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-c3ad675b",
+   "question": "Which sister of Martha sat at Jesus' feet and heard his word?",
+   "answer": "Mary",
+   "reference": "Luke 10:39-40",
+   "book": "Luke",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-2c47581d",
+   "question": "Which captain of the host of the king of Syria was a leper?",
+   "answer": "Naaman",
+   "reference": "2 Kings 5:1",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-e0cfc546",
+   "question": "To which village were two disciples going when the risen Jesus drew near and went with them?",
+   "answer": "Emmaus",
+   "reference": "Luke 24:13-15",
+   "book": "Luke",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-a6ec32b2",
+   "question": "In Zechariah, on what does the king come to the daughter of Zion, lowly?",
+   "answer": "Riding upon an ass, and upon a colt the foal of an ass",
+   "reference": "Zechariah 9:9",
+   "book": "Zechariah",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-615e3c81",
+   "question": "What name did Jacob give to the place where he dreamed of the ladder?",
+   "answer": "Bethel",
+   "reference": "Genesis 28:19",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-5158786a",
+   "question": "In the parable, which beggar was laid at the rich man's gate, full of sores?",
+   "answer": "Lazarus",
+   "reference": "Luke 16:20",
+   "book": "Luke",
+   "testament": "new",
+   "category": "teachings",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-2958dbfd",
+   "question": "On what were the commandments written that God gave to Moses?",
+   "answer": "Two tables of stone",
+   "reference": "Exodus 31:18",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-1a8b5d9d",
+   "question": "Which two of the men who searched the land said it was an exceeding good land?",
+   "answer": "Joshua and Caleb",
+   "reference": "Numbers 14:6-8",
+   "book": "Numbers",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-f69de9be",
+   "question": "At the first passover, what were the Israelites told to strike on the side posts and the upper door post of their houses?",
+   "answer": "The blood of the lamb",
+   "reference": "Exodus 12:5-7",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-2ec45735",
+   "question": "Who was the mother of Ishmael?",
+   "answer": "Hagar",
+   "reference": "Genesis 16:15",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-e494854f",
+   "question": "Who were the father and mother of John the Baptist?",
+   "answer": "Zacharias and Elisabeth",
+   "reference": "Luke 1:5; Luke 1:13",
+   "book": "Luke",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-c7b57c6e",
+   "question": "In Genesis, what did God make on the fourth day to give light upon the earth?",
+   "answer": "Two great lights and the stars (the sun, the moon and the stars)",
+   "reference": "Genesis 1:16-19",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-1f605eb5",
+   "question": "Who took of the accursed thing at Jericho, so that Israel was troubled?",
+   "answer": "Achan",
+   "reference": "Joshua 7:1",
+   "book": "Joshua",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-d895cb70",
+   "question": "Which judge vowed a vow to the LORD that fell upon his only daughter?",
+   "answer": "Jephthah",
+   "reference": "Judges 11:30-35",
+   "book": "Judges",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-b846ab97",
+   "question": "In a dream on his way to Haran, what did Jacob see set up on the earth and reaching to heaven?",
+   "answer": "A ladder, with the angels of God going up and down on it",
+   "reference": "Genesis 28:10-12",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-aceab5a7",
+   "question": "In the parable of the Pharisee and the publican, where did the two men go up to pray?",
+   "answer": "Into the temple",
+   "reference": "Luke 18:10",
+   "book": "Luke",
+   "testament": "new",
+   "category": "teachings",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-72b4afc4",
+   "question": "Which king of Persia made a proclamation to build the house of the LORD at Jerusalem?",
+   "answer": "Cyrus",
+   "reference": "Ezra 1:1-3",
+   "book": "Ezra",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-3030d2b4",
+   "question": "In which land did Job live?",
+   "answer": "The land of Uz",
+   "reference": "Job 1:1",
+   "book": "Job",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-dc2253e3",
+   "question": "Complete the song of the heavenly host: \"Glory to God in the highest, and on earth ...\"",
+   "answer": "peace, good will toward men",
+   "reference": "Luke 2:14",
+   "book": "Luke",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-6b3ed9e8",
+   "question": "In Galatians, what is named first in the fruit of the Spirit?",
+   "answer": "Love",
+   "reference": "Galatians 5:22",
+   "book": "Galatians",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-e85eaf85",
+   "question": "After Simon let down the net at the word of Jesus, what did they enclose?",
+   "answer": "A great multitude of fishes, so that their net brake",
+   "reference": "Luke 5:4-6",
+   "book": "Luke",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-687425d5",
+   "question": "Which rich man laid the body of Jesus in his own new tomb?",
+   "answer": "Joseph of Arimathaea",
+   "reference": "Matthew 27:57-60",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-3abd6afa",
+   "question": "Which son of Jonathan, lame on both his feet, ate continually at the table of King David?",
+   "answer": "Mephibosheth",
+   "reference": "2 Samuel 9:6-7; 2 Samuel 9:13",
+   "book": "2 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-7d260456",
+   "question": "What did a woman pour on the head of Jesus from an alabaster box in Bethany?",
+   "answer": "Ointment of spikenard, very precious",
+   "reference": "Mark 14:3",
+   "book": "Mark",
+   "testament": "new",
+   "category": "things",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-dfb7b66d",
+   "question": "When Peter asked how often he should forgive his brother, what did Jesus answer?",
+   "answer": "Until seventy times seven",
+   "reference": "Matthew 18:21-22",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-df5ff8e3",
+   "question": "Who was the father in law of Moses, the priest of Midian?",
+   "answer": "Jethro",
+   "reference": "Exodus 18:1",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-145083e2",
+   "question": "What did the father have killed when the prodigal son came home?",
+   "answer": "The fatted calf",
+   "reference": "Luke 15:23",
+   "book": "Luke",
+   "testament": "new",
+   "category": "teachings",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-00db0961",
+   "question": "What did the mother of Samuel make for him and bring from year to year?",
+   "answer": "A little coat",
+   "reference": "1 Samuel 2:19",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-2b285d86",
+   "question": "According to Proverbs, what is \"the beginning of knowledge\"?",
+   "answer": "The fear of the LORD",
+   "reference": "Proverbs 1:7",
+   "book": "Proverbs",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-64e55983",
+   "question": "Complete the saying of Jesus: \"I am the bread of ...\"",
+   "answer": "life",
+   "reference": "John 6:35",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-d287b715",
+   "question": "What did Jesus call \"the first and great commandment\"?",
+   "answer": "To love the Lord thy God with all thy heart, soul and mind",
+   "reference": "Matthew 22:37-38",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "teachings",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-46a5a173",
+   "question": "Complete the saying of Jesus: \"I am the light of the ...\"",
+   "answer": "world",
+   "reference": "John 8:12",
+   "book": "John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-e91d9835",
+   "question": "Out of what did the LORD answer Job?",
+   "answer": "The whirlwind",
+   "reference": "Job 38:1",
+   "book": "Job",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-df868bcb",
+   "question": "By day, in what did the LORD go before Israel to lead them the way?",
+   "answer": "A pillar of a cloud",
+   "reference": "Exodus 13:21",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-0a17ff66",
+   "question": "In which town did a widow's barrel of meal and cruse of oil not fail while Elijah stayed with her?",
+   "answer": "Zarephath",
+   "reference": "1 Kings 17:9-16",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-7fbda004",
+   "question": "What sign did Judas give to those who came to take Jesus?",
+   "answer": "A kiss",
+   "reference": "Matthew 26:48-49",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-ecf1623d",
+   "question": "Which centurion in Caesarea saw an angel in a vision and sent men to Joppa for Peter?",
+   "answer": "Cornelius",
+   "reference": "Acts 10:1-5",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-27593315",
+   "question": "What does the name Golgotha mean?",
+   "answer": "A place of a skull",
+   "reference": "Matthew 27:33",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-f25cc85a",
+   "question": "Who was the first son of Adam and Eve?",
+   "answer": "Cain",
+   "reference": "Genesis 4:1",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-3e17723d",
+   "question": "In Samson's riddle, what came forth \"out of the strong\"?",
+   "answer": "Sweetness",
+   "reference": "Judges 14:14",
+   "book": "Judges",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-8440be1a",
+   "question": "From what did God form the first man?",
+   "answer": "The dust of the ground",
+   "reference": "Genesis 2:7",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-67ffa8dd",
+   "question": "Who hid the two spies of Israel on the roof of her house in Jericho?",
+   "answer": "Rahab",
+   "reference": "Joshua 2:1-6",
+   "book": "Joshua",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-3de44aee",
+   "question": "Which prophet answered the voice of the Lord, \"Here am I; send me\"?",
+   "answer": "Isaiah",
+   "reference": "Isaiah 1:1; Isaiah 6:8",
+   "book": "Isaiah",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-034cfd63",
+   "question": "Whose soul was knit with the soul of David?",
+   "answer": "Jonathan, the son of Saul",
+   "reference": "1 Samuel 18:1",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-8a9cde05",
+   "question": "Which three disciples did Jesus lead up into a high mountain, where he was transfigured before them?",
+   "answer": "Peter, James and John",
+   "reference": "Mark 9:2",
+   "book": "Mark",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-549f4cc5",
+   "question": "When Israel turned from the house of David, whom did they call to the congregation and make king over all Israel?",
+   "answer": "Jeroboam",
+   "reference": "1 Kings 12:19-20",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-6ee76f90",
+   "question": "Complete the words of Mary: \"My soul doth magnify ...\"",
+   "answer": "the Lord",
+   "reference": "Luke 1:46",
+   "book": "Luke",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-41f4c0fe",
+   "question": "Whom did Elijah find plowing with twelve yoke of oxen, and cast his mantle upon him?",
+   "answer": "Elisha the son of Shaphat",
+   "reference": "1 Kings 19:19",
+   "book": "1 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-83178dec",
+   "question": "Which daughter of Saul was given to David as his wife?",
+   "answer": "Michal",
+   "reference": "1 Samuel 18:27",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-df35e4f1",
+   "question": "Which silversmith at Ephesus made silver shrines and stirred up the craftsmen?",
+   "answer": "Demetrius",
+   "reference": "Acts 19:24",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-8dc8390d",
+   "question": "What new name was Jacob given after he wrestled until the breaking of the day?",
+   "answer": "Israel",
+   "reference": "Genesis 32:24-28",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-cca42944",
+   "question": "Before Festus, to whom did Paul appeal?",
+   "answer": "Caesar",
+   "reference": "Acts 25:10-11",
+   "book": "Acts",
+   "testament": "new",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-5eac7b76",
+   "question": "From which town was Jesse, the father of David?",
+   "answer": "Bethlehem",
+   "reference": "1 Samuel 16:1",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-563a524d",
+   "question": "What animal did Samson tear apart with nothing in his hand, on the way to Timnath?",
+   "answer": "A young lion",
+   "reference": "Judges 14:5-6",
+   "book": "Judges",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-27240734",
+   "question": "Which king fell upon his own sword in the battle at mount Gilboa?",
+   "answer": "Saul",
+   "reference": "1 Samuel 31:1-4",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-2a71c4e6",
+   "question": "When Jesus was transfigured, who appeared talking with him?",
+   "answer": "Elias with Moses (Elijah and Moses)",
+   "reference": "Mark 9:4",
+   "book": "Mark",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-636baa8a",
+   "question": "In the parable, what did God call the rich man who planned to pull down his barns and build greater?",
+   "answer": "\"Thou fool\"",
+   "reference": "Luke 12:18-20",
+   "book": "Luke",
+   "testament": "new",
+   "category": "teachings",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-fd4456da",
+   "question": "Complete the beatitude: \"Blessed are the peacemakers: for they shall be called ...\"",
+   "answer": "the children of God",
+   "reference": "Matthew 5:9",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-57b769f2",
+   "question": "In Revelation, to how many churches in Asia does John write?",
+   "answer": "Seven",
+   "reference": "Revelation 1:4",
+   "book": "Revelation",
+   "testament": "new",
+   "category": "numbers",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-274089aa",
+   "question": "What came up at even and covered the camp when the people asked for flesh to eat?",
+   "answer": "Quails",
+   "reference": "Exodus 16:13",
+   "book": "Exodus",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-eca2407b",
+   "question": "In Nebuchadnezzar's dream of a great image, of what was the head made?",
+   "answer": "Fine gold",
+   "reference": "Daniel 2:31-32",
+   "book": "Daniel",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-b6d4b7de",
+   "question": "From which country were Ruth and Orpah?",
+   "answer": "Moab",
+   "reference": "Ruth 1:4",
+   "book": "Ruth",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-474a1db6",
+   "question": "Complete the words of 1 John: \"He that loveth not knoweth not God; for God is ...\"",
+   "answer": "love",
+   "reference": "1 John 4:8",
+   "book": "1 John",
+   "testament": "new",
+   "category": "words",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-c1dd916d",
+   "question": "Which servant of Elisha ran after Naaman for a reward and went out a leper as white as snow?",
+   "answer": "Gehazi",
+   "reference": "2 Kings 5:20-27",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-c8899d66",
+   "question": "To whose house was Jeremiah told to go down, to hear the words of the LORD?",
+   "answer": "The potter's house",
+   "reference": "Jeremiah 18:1-4",
+   "book": "Jeremiah",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-7d749f93",
+   "question": "What did Elisha ask of Elijah before Elijah was taken from him?",
+   "answer": "A double portion of his spirit",
+   "reference": "2 Kings 2:9",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-00d48483",
+   "question": "Complete the verse from Ecclesiastes: \"To every thing there is a season, and a time to every purpose under ...\"",
+   "answer": "the heaven",
+   "reference": "Ecclesiastes 3:1",
+   "book": "Ecclesiastes",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-caa58e25",
+   "question": "What did a widow have in her house that Elisha multiplied, so that she could pay her debt?",
+   "answer": "A pot of oil",
+   "reference": "2 Kings 4:2-7",
+   "book": "2 Kings",
+   "testament": "old",
+   "category": "events",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-be7c991d",
+   "question": "In which part of Egypt did Israel and his family settle?",
+   "answer": "The country of Goshen",
+   "reference": "Genesis 47:27",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-a0838a2b",
+   "question": "Who first found his own brother Simon and brought him to Jesus?",
+   "answer": "Andrew",
+   "reference": "John 1:40-42",
+   "book": "John",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-882cb95b",
+   "question": "From which city was the Philistine champion Goliath?",
+   "answer": "Gath",
+   "reference": "1 Samuel 17:4",
+   "book": "1 Samuel",
+   "testament": "old",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-e4aba2cb",
+   "question": "Which king sought the young child to destroy him?",
+   "answer": "Herod",
+   "reference": "Matthew 2:13",
+   "book": "Matthew",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-ab175fab",
+   "question": "What was the island called where Paul and the others escaped to land after the shipwreck?",
+   "answer": "Melita (Malta)",
+   "reference": "Acts 28:1",
+   "book": "Acts",
+   "testament": "new",
+   "category": "places",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-87504f46",
+   "question": "What was the name of the high priest's servant whose right ear Simon Peter cut off?",
+   "answer": "Malchus",
+   "reference": "John 18:10",
+   "book": "John",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-965e2e5b",
+   "question": "Which king of Salem brought out bread and wine and blessed Abram?",
+   "answer": "Melchizedek",
+   "reference": "Genesis 14:18-19",
+   "book": "Genesis",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-96963db2",
+   "question": "What did Samson tell Delilah had never come upon his head?",
+   "answer": "A razor, for he was a Nazarite",
+   "reference": "Judges 16:17",
+   "book": "Judges",
+   "testament": "old",
+   "category": "people",
+   "difficulty": "easy"
+  },
+  {
+   "id": "bt-45d95faa",
+   "question": "Who used sorcery in Samaria and offered the apostles money?",
+   "answer": "Simon",
+   "reference": "Acts 8:9; Acts 8:18-19",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-6c411975",
+   "question": "In the book of Isaiah, which animal shall dwell with the lamb?",
+   "answer": "The wolf",
+   "reference": "Isaiah 11:6",
+   "book": "Isaiah",
+   "testament": "old",
+   "category": "words",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-97a6acf1",
+   "question": "Which two brothers did Jesus surname Boanerges, \"The sons of thunder\"?",
+   "answer": "James and John, the sons of Zebedee",
+   "reference": "Mark 3:17",
+   "book": "Mark",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "hard"
+  },
+  {
+   "id": "bt-3e38032d",
+   "question": "Which disciple at Lystra, the son of a Jewess and of a Greek father, did Paul take with him?",
+   "answer": "Timotheus (Timothy)",
+   "reference": "Acts 16:1-3",
+   "book": "Acts",
+   "testament": "new",
+   "category": "people",
+   "difficulty": "medium"
+  },
+  {
+   "id": "bt-4523a676",
+   "question": "What are the days called that the Jews kept in memory of their deliverance in the time of Esther?",
+   "answer": "Purim",
+   "reference": "Esther 9:26-28",
+   "book": "Esther",
+   "testament": "old",
+   "category": "things",
+   "difficulty": "hard"
+  }
+ ]
+}
